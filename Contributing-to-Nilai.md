@@ -10,7 +10,7 @@ If you would like to become a full-time contributor to Nilai we'd love to have y
 
 #### Git Branching Model
 
-Losely based on [Vincent Driessen's git branching model](http://nvie.com/posts/a-successful-git-branching-model/) we try to keep ourselves to a standard when it comes to branching, collaboration, etc. Here is how we use branches.
+Loosely based on [Vincent Driessen's git branching model](http://nvie.com/posts/a-successful-git-branching-model/) we try to keep ourselves to a standard when it comes to branching, collaboration, etc. Here is how we use branches.
 
 - **master** - the current code running on production.
 - **release-{VERSION}** - our "staging" branch. Where all features, fixes, etc. end up for a release. We QA against this branch.
