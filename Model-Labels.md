@@ -1,4 +1,5 @@
 **Path:** /application/models/labels_model.php
+
 **Extends:** /application/core/Plain_Model.php
 
 This model controls the I/O of data for the `labels` table in the database. It does all your reading and writing to and from the database.
