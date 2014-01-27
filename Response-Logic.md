@@ -5,7 +5,7 @@ We are going to use the example of getting your most current marks, 30 at a time
 
 ### Web View
 
-Simply log into your site and send a request via your browser to `http://SITENAME.com/marks`. You will be return a response like the following.
+Simply log into your site and send a request via your browser to `http://SITENAME.com/marks`. You will be returned a response like the following.
 
 #### Response
 ```php
