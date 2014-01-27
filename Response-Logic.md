@@ -163,7 +163,7 @@ Simply send an ajax request to `/marks`. The response will be below.
 As you can see you still get the same marks information, it's just in a different format. We don't include any of the stats and such here by default since you are just polling for marks info. You can get the stats, tags, etc all on different URL calls. All accesible from anywhere at anytime.
 
 ### API Call
-Generally to make an API call you are going to use a utility like cURL to hit access a URL remotely. Magically you still use the same access point as above. The only change is you must send your `user_token` provided to you with your account. API calls don't start a session, we read your random 30 digit security token and look up your user information. Anytime `user_token` is found in the URL we treat this as API call. You cannot update an of your user information with the API, only access your marks and labels.
+Generally to make an API call you are going to use a utility like cURL to hit access a URL remotely. Magically you still use the same access point as above. The only change is you must send your `user_token` provided to you with your account. API calls don't start a session, we read your random 30 digit security token and look up your user information. Anytime `user_token` is found in the URL we treat this as API call. You cannot update any of your user information with the API, only access your marks and labels.
 
 Simply send an API request to `https://SITE.com/marks`. It is recommended to always use a secure connection. The response will be below.
 
