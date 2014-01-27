@@ -41,7 +41,7 @@ Array
                         (
                         )
 
-                )...
+                )
     [page] => 1
     [pages] => 3
     [per_page] => 30
@@ -151,7 +151,7 @@ Simply send an ajax request to `/marks`. The response will be below.
          "tags":{
 
          }
-      },...
+      }
    },
    "page":1,
    "pages":1,
@@ -184,7 +184,7 @@ Simply send an API request to `https://SITE.com/marks`. It is recommended to alw
          "tags":{
 
          }
-      },...
+      }
    },
    "page":1,
    "pages":1,
