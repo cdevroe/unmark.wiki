@@ -123,7 +123,7 @@ Array
 
         )
 
-    [total] => 154
+    [total] => 72
     [view] => marks/index
 ```
 
@@ -154,9 +154,9 @@ Simply send an ajax request to `/marks`. The response will be below.
       }
    },
    "page":1,
-   "pages":1,
+   "pages":3,
    "per_page":30,
-   "total":6
+   "total":72
 }
 ```
 
@@ -187,9 +187,9 @@ Simply send an API request to `https://SITE.com/marks`. It is recommended to alw
       }
    },
    "page":1,
-   "pages":1,
+   "pages":3,
    "per_page":30,
-   "total":6
+   "total":72
 }
 ```
 
