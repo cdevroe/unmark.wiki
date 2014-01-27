@@ -1,4 +1,4 @@
-Hey, how's it going there. Not much to see on this page, maybe you will find more at one of the links below:
+Hey, how's it going there? Below is a bunch of documenation for Nilai. Read it till your eyes bleed. No seriously, do that.
 
 ## Configuration
 * [Configuration Files](https://github.com/plainmade/nilai/wiki/Configuration-files)
