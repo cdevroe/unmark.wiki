@@ -31,4 +31,5 @@ For those of you who have a thirst for information, feel free to click on the li
 
 ### Helpers
 * [Data](https://github.com/plainmade/nilai/wiki/Helper-Data)
+* [Hash](https://github.com/plainmade/nilai/wiki/Helper-Hash)
 * [Validation](https://github.com/plainmade/nilai/wiki/Helper-Validation)
