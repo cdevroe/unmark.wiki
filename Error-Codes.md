@@ -126,7 +126,7 @@ For actions like simple ajax requests to update a password, email address or res
 On `success` equals `true` if data is to be returned it will be provided in the form needed. Most times when `success` is equal to `true`, it will be the only only key/value returned.
 
 ### Error Sample
-```json
+```javascript
 {
     'success': false,
     'message': 'The reason your request failed.'
@@ -134,14 +134,14 @@ On `success` equals `true` if data is to be returned it will be provided in the 
 ```
 
 ### Success Sample - Simplified
-```json
+```javascript
 {
     'success': true
 }
 ```
 
 ### Success Sample - With Data Returned for getting a token
-```json
+```javascript
 {
     'success': true,
     'token': 'q234asdfq345asdfaw45fdsEDET'
