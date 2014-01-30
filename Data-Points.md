@@ -15,6 +15,11 @@ All web view requests will **always** have the following data. However, you shou
         <td>The current user's CSRF token.</td>
     </tr>
     <tr>
+        <td>errors</td>
+        <td>Array</td>
+        <td>An array with any errors and error numbers/codes as the key. This will **ONLY** be present if there is an error or warning. The key is the error code and the value is the message.</td>
+    </tr>
+    <tr>
         <td>flash_message</td>
         <td>Array</td>
         <td>An array with type and message if there are any flash messages to show on the current page.</td>
@@ -260,3 +265,5 @@ All web view requests will **always** have the following data. However, you shou
         <td>The user's email address.</td>
     </tr>
 </table>
+
+## Route: /marks/label
