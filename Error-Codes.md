@@ -119,6 +119,21 @@ We return errors in two different methods. For the main application (marks, labe
     </tr>
 </table>
 
+### How to set an error in the application
+It's easy to set an error. Simply reference this list, if the error doesn't fit add a new one to the [App Configuration File](). After that you can call the formatError helper and send the correct error number. It will return an array with the key being the error number and value being the error message.
+
+#### Example
+```php
+$this->data['errors'] = formatErrors(100);
+
+// $this->data['errors'] would be an array that looks like this
+array(
+    100 => 'Security token is invalid.'
+);
+```
+
+Doing this will allow you to keep your error messages in one place and fix them once.
+
 
 ## Supplementary actions
 For actions like simple ajax requests to update a password, email address or reset a password we use a simplified error report. When you get your JSON response there will always be a `success` key. It will be a `boolean` set to `true` or `false`. If false the action failed, if true you are good-to-go. If `false` there will also always be a `message` key returned and the value will be the error message.
