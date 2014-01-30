@@ -147,9 +147,9 @@ This method is nice to evaluate a large portion of options at once. It calls `is
 
 #### Example
 ```php
-//$this->data_types is defined in model __constructor
 $required = array('email','password');
-$options = array('email'=>'jeff@plainmade.com','password'=>'My Password');
+$options  = array('email'=>'jeff@myemail.com','password'=>'My Password');
+
 if (validate($options, $this->data_types, $required)) {
     //Yeah, you did it
 }
