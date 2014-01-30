@@ -99,7 +99,7 @@ Return back if the value passed in is valid against the type.
 </table>
 
 #### Example
-```
+```php
 if (is_valid($password, 'password')) {
     // Have fun
 }
@@ -146,7 +146,7 @@ This method is nice to evaluate a large portion of options at once. It calls `is
 </table>
 
 #### Example
-```
+```php
 //$this->data_types is defined in model __constructor
 $required = array('email','password');
 $options = array('email'=>'jeff@plainmade.com','password'=>'My Password');
