@@ -266,4 +266,124 @@ All web view requests will **always** have the following data. However, you shou
     </tr>
 </table>
 
-## Route: /marks/label
+## Lookup Pages
+The following data is shown for all response types when requesting marks, no matter the lookup type.
+
+<table>
+    <tr>
+        <th>Key</th>
+        <th>Type</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>page</td>
+        <td>Integer</td>
+        <td>The current results page you are viewing. Only shown if total >= 1.</td>
+    </tr>
+    <tr>
+        <td>pages</td>
+        <td>Integer</td>
+        <td>The total pages the lookup has. Only shown if total >= 1.</td>
+    </tr>
+    <tr>
+        <td>per_page</td>
+        <td>Integer</td>
+        <td>How many results are being shown per page. Only shown if total >= 1.</td>
+    </tr>
+    <tr>
+        <td>total</td>
+        <td>Integer</td>
+        <td>The total results for the current lookup. Always shown.</td>
+    </tr>
+</table>
+
+## Route: /marks/*
+The following data is shown on all mark lookup pages, no matter the lookup type or response type.
+
+<table>
+    <tr>
+        <th>Key</th>
+        <th>Type</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>marks</td>
+        <td>Array</td>
+        <td>An array of marks for the current lookup. Will only be present if total > 0. If 0, the error key will be found.</td>
+    </tr>
+    <tr>
+        <td>marks[x].mark_id</td>
+        <td>Integer</td>
+        <td>The mark id.</td>
+    </tr>
+    <tr>
+        <td>marks[x].notes</td>
+        <td>String</td>
+        <td>The notes for this mark. Hashtags will be automatically linked.</td>
+    </tr>
+    <tr>
+        <td>marks[x].created_on</td>
+        <td>Datetime</td>
+        <td>The date and time the mark was created (EST).</td>
+    </tr>
+    <tr>
+        <td>marks[x].archived_on</td>
+        <td>Datetime</td>
+        <td>The date and time the mark was archived (EST). NULL if not archived.</td>
+    </tr>
+    <tr>
+        <td>marks[x].title</td>
+        <td>String</td>
+        <td>The title of the mark.</td>
+    </tr>
+    <tr>
+        <td>marks[x].url</td>
+        <td>String</td>
+        <td>The URL of the mark.</td>
+    </tr>
+    <tr>
+        <td>marks[x].embed</td>
+        <td>String</td>
+        <td>If an embed was found, the HTML will be listed here.</td>
+    </tr>
+    <tr>
+        <td>marks[x].label_id</td>
+        <td>Integer</td>
+        <td>The label id associated to this mark.</td>
+    </tr>
+    <tr>
+        <td>marks[x].label_name</td>
+        <td>String</td>
+        <td>The label name associated to this mark.</td>
+    </tr>
+    <tr>
+        <td>marks[x].tags</td>
+        <td>Array</td>
+        <td>An array of tags associated to this mark.</td>
+    </tr>
+    <tr>
+        <td>marks[x].tags['slug']</td>
+        <td>Array</td>
+        <td>The data for the specific tag.</td>
+    </tr>
+    <tr>
+        <td>marks[x].tags['slug']['tag_id']</td>
+        <td>Integer</td>
+        <td>The tag id.</td>
+    </tr>
+    <tr>
+        <td>marks[x].tags['slug']['name']</td>
+        <td>String</td>
+        <td>The tag name.</td>
+    </tr>
+    <tr>
+        <td>marks[x].tags['slug']['slug']</td>
+        <td>String</td>
+        <td>The tag slug.</td>
+    </tr>
+    <tr>
+        <td>marks[x].nice_time</td>
+        <td>String</td>
+        <td>A nice, readable way to view the time the mark was created. IE: 10 hours ago.</td>
+    </tr>
+</table>
