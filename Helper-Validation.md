@@ -148,7 +148,7 @@ This method is nice to evaluate a large portion of options at once. It calls `is
 #### Example
 ```php
 $required = array('email','password');
-$options  = array('email'=>'jeff@myemail.com','password'=>'My Password');
+$options  = array('email'=>'jeff@myemail.com','password'=>'Password123');
 
 if (validate($options, $this->data_types, $required)) {
     //Yeah, you did it
