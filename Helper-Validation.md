@@ -40,6 +40,10 @@ Return back if the value passed in is valid against the type.
         <td>regex to validate an email address</td>
     </tr>
     <tr>
+        <td>md5</td>
+        <td>Checks for a string with a length of 32.</td>
+    </tr>
+    <tr>
         <td>numeric</td>
         <td>checks if the variable is a positive number</td>
     </tr>
@@ -48,12 +52,24 @@ Return back if the value passed in is valid against the type.
         <td>regex to validate a password (min 6 characters, at least one uppercase letter and one number)</td>
     </tr>
     <tr>
+        <td>slug</td>
+        <td>Checks for a valid slug. Letter, numbers and dashes only.</td>
+    </tr>
+    <tr>
         <td>string</td>
         <td>Checks to make sure the value is a string.</td>
     </tr>
     <tr>
         <td>time</td>
         <td>Checks for a time in the following format: 00:00:00</td>
+    </tr>
+    <tr>
+        <td>url</td>
+        <td>Checks to see if a scheme and host exist.</td>
+    </tr>
+    <tr>
+        <td>variable</td>
+        <td>Checks for to make sure it is a valid PHP variable.</td>
     </tr>
 </table>
 
