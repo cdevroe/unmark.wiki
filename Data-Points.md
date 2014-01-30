@@ -387,3 +387,50 @@ The following data is shown on all mark lookup pages, no matter the lookup type 
         <td>A nice, readable way to view the time the mark was created. IE: 10 hours ago.</td>
     </tr>
 </table>
+
+## Route: /marks/label/{LABEL_SLUG OR LABEL_ID}
+The following data is shown on all label lookup pages.
+
+<table>
+    <tr>
+        <th>Key</th>
+        <th>Type</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>active_label</td>
+        <td>Array</td>
+        <td>An array the current label being looked up. Only return for web views.</td>
+    </tr>
+    <tr>
+        <td>active_label['label_id']</td>
+        <td>Integer</td>
+        <td>The current label_id.</td>
+    </tr>
+    <tr>
+        <td>active_label['label_name']</td>
+        <td>String</td>
+        <td>The current label's name.</td>
+    </tr>
+    <tr>
+        <td>labels[x].current</td>
+        <td>Boolean</td>
+        <td>True if current, false if not.</td>
+    </tr>
+</table>
+
+## Route: /marks/tags/{TAG_SLUG OR TAG_ID}
+The following data is shown on all tag lookup pages.
+
+<table>
+    <tr>
+        <th>Key</th>
+        <th>Type</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>tags[popular|recent][x].current</td>
+        <td>Boolean</td>
+        <td>True if current, false if not.</td>
+    </tr>
+</table>
