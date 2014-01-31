@@ -267,7 +267,7 @@ All web view requests will **always** have the following data. However, you shou
 </table>
 
 ## Lookup Pages
-The following data is shown for all response types when requesting marks, no matter the lookup type.
+The following data is shown for all response types when requesting marks, tags or labels; no matter the lookup type.
 
 <table>
     <tr>
