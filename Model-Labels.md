@@ -8,7 +8,7 @@
     <tr>
         <td>Labels_Model</td>
         <td><a href="https://github.com/plainmade/nilai/wiki/Model-Plain">Plain_Model</a></td>
-        </td>labels</td>
+        <td>labels</td>
         <td>/application/models/labels_model.php</td>
     </tr>
 </table>
