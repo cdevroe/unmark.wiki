@@ -124,11 +124,11 @@ It's easy to set an error. Simply reference this list, if the error doesn't fit 
 
 #### Example
 ```php
-$this->data['errors'] = formatErrors(100);
+$this->data['errors'] = formatErrors(600);
 
 // $this->data['errors'] would be an array that looks like this
 array(
-    100 => 'Security token is invalid.'
+    600 => 'Security token is invalid.'
 );
 ```
 
