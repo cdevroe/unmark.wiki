@@ -35,7 +35,6 @@ $ php index.php cron
 ______
 
 
-
 ### `processEmbeds` - Protected
 Used to run through all the marks in the `marks` table and look for embeds. If an embed is found, it saves it; else marks the record as processed.
 
