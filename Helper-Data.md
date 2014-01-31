@@ -1,4 +1,14 @@
-**Path:** /application/helpers/data_helper.php
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Path</th>
+    </tr>
+    <tr>
+        <td>Data Helper</td>
+        <td>/application/helpers/data_helper.php</td>
+    </tr>
+</table>
+
 
 These methods help manipulate data (typically strings) for use in the application.
 

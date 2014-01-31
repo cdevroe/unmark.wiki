@@ -181,7 +181,7 @@ Adds a mark to the systems and to the user's account.
 
 #### Example
 ```php
-$mark = parent::addMark(array(
+$mark = $this->addMark(array(
     'url'      => 'http://somesite.com',
     'title'    => 'Site Title',
     'label_id' => 7

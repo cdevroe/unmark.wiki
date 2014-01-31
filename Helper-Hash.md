@@ -1,4 +1,13 @@
-**Path:** /application/helpers/hash_helper.php
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Path</th>
+    </tr>
+    <tr>
+        <td>Hash Helper</td>
+        <td>/application/helpers/hash_helper.php</td>
+    </tr>
+</table>
 
 These encryption methods will do the base64 encoding and decoding for you. It is wise to use the base64 version of the encrypted string for database storage as there are no conflicting DB characters present and it can be decoded back to the raw hash easily.
 

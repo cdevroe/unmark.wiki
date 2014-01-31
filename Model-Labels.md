@@ -1,6 +1,15 @@
-**Path:** /application/models/labels_model.php
-
-**Extends:** /application/core/Plain_Model.php
+<table>
+    <tr>
+        <th>Model</th>
+        <th>Extends</th>
+        <th>Path</th>
+    </tr>
+    <tr>
+        <td>Labels_Model</td>
+        <td>[Plain_Model](https://github.com/plainmade/nilai/wiki/Model-Plain)</td>
+        <td>/application/models/labels_model.php</td>
+    </tr>
+</table>
 
 This model controls the I/O of data for the `labels` table in the database. It does all your reading and writing to and from the database.
 

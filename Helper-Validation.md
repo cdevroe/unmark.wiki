@@ -1,4 +1,13 @@
-**Path:** /application/helpers/validation_helper.php
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Path</th>
+    </tr>
+    <tr>
+        <td>Validation Helper</td>
+        <td>/application/helpers/validation_helper.php</td>
+    </tr>
+</table>
 
 These methods will be your sanity checking methods. You can easily pass an array of data in and figure out if they are valid or not. Errors will be returned for each item that does not pass the evaluation.
 
