@@ -8,112 +8,112 @@ We return errors in two different methods. For the main application (marks, labe
         <td>Notes</th>
     </tr>
     <tr>
-        <td>10</td>
+        <td>1</td>
         <td>Mark could not be archived.</td>
-        <td>Mark errors have reserved error numbers from 10 to 19.</td>
+        <td>Mark errors have reserved error numbers from 1 to 29.</td>
     </tr>
     <tr>
-        <td>11</td>
+        <td>2</td>
         <td>No Marks Found.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>12</td>
+        <td>3</td>
         <td>Mark could not be updated.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>13</td>
+        <td>4</td>
         <td>Mark with this id could not be found for this account.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>14</td>
+        <td>5</td>
         <td>Mark could not be restored.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>15</td>
+        <td>6</td>
         <td>Could not add mark.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>20</td>
+        <td>30</td>
         <td>No `label_id` was found.</td>
-        <td>Label errors have reserved error numbers from 20 to 29.</td>
+        <td>Label errors have reserved error numbers from 30 to 59.</td>
     </tr>
     <tr>
-        <td>21</td>
+        <td>31</td>
         <td>No label found using this label_id for your account.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>22</td>
+        <td>32</td>
         <td>No labels found for your account.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>23</td>
+        <td>33</td>
         <td>This type of label could not be found.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>24</td>
+        <td>34</td>
         <td>Label already exists for this account.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>25</td>
+        <td>35</td>
         <td>No options found to update for this label.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>26</td>
+        <td>36</td>
         <td>Label could not be created.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>27</td>
+        <td>37</td>
         <td>You do not have access to create a system level label.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>28</td>
+        <td>38</td>
         <td>Label already exists for this account.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>29</td>
+        <td>39</td>
         <td>Label could not be updated.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>30</td>
+        <td>60</td>
         <td>No tags found.</td>
-        <td>Tag errors have reserved error numbers from 30 to 39.</td>
+        <td>Tag errors have reserved error numbers from 60 to 89.</td>
     </tr>
     <tr>
-        <td>31</td>
+        <td>61</td>
         <td>No tag provided.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>32</td>
+        <td>62</td>
         <td>Tag could not be added.</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>100</td>
+        <td>600</td>
         <td>Security token is invalid.</td>
-        <td>System errors have reserved error numbers from 100 to 199.</td>
+        <td>System errors have reserved error numbers from 600 to 699.</td>
     </tr>
     <tr>
-        <td>101</td>
+        <td>601</td>
         <td>Internal Error</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>102</td>
+        <td>602</td>
         <td>Validation Errors</td>
         <td>If you get this error the message will be an array of errors. We return multiple validation errors if found.</td>
     </tr>
