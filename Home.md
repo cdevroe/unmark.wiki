@@ -25,6 +25,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Cron](https://github.com/plainmade/nilai/wiki/Controller-Cron)
 * [Help](https://github.com/plainmade/nilai/wiki/Controller-Help)
 * [Install](https://github.com/plainmade/nilai/wiki/Controller-Install)
+* [Labels](https://github.com/plainmade/nilai/wiki/Controller-Labels)
 
 ### Libraries
 * [Plain Sessions](https://github.com/plainmade/nilai/wiki/PlainSession-library)
