@@ -40,4 +40,4 @@ Renders view for `/help/how`.
 ______
 
 ### `index` - Public
-Default route. Redirects to `/help/now`.
+Default route. Redirects to `/help/how`.
