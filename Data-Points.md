@@ -304,10 +304,12 @@ The following data is shown on all mark requests, no matter the lookup type or r
 ```javascript
 // URL: /marks
 {
-    marks: [
-        mark_id: MARK_ID,
-        ...
-    ];
+    marks: {
+        0: {
+            mark_id: MARK_ID,
+            ...
+        },
+    };
 }
 ```
 
