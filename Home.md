@@ -21,7 +21,7 @@ The application comes with standard error codes for main actions. Supplementary 
 For those of you who have a thirst for information, feel free to click on the links below if you want to know more about what the application does at the code level. Below are links to controllers, models, libraries, etc. All with in-depth documentation on what there is and the requirements to use it. Enjoy.
 
 ### Controllers
-* Coming Soon
+* [Plain Controller](https://github.com/plainmade/nilai/wiki/Controller-Plain)
 
 ### Libraries
 * Coming Soon
