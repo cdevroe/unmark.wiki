@@ -104,12 +104,12 @@ We return errors in two different methods. For the main application (marks, labe
     </tr>
     <tr>
         <td>90</td>
-        <td>Account with given email does not exist</td>
-        <td>Password recovery errors have reserved error numbers from 90 to 99</td>
+        <td>Account with given email does not exist.</td>
+        <td>Password recovery errors have reserved error numbers from 90 to 99.</td>
     </tr>
     <tr>
         <td>91</td>
-        <td>Invalid password recovery token</td>
+        <td>Invalid password recovery token.</td>
         <td>-</td>
     </tr>
     <tr>
