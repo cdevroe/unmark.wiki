@@ -297,8 +297,28 @@ The following data is shown for all response types when requesting marks, tags o
     </tr>
 </table>
 
-## Route: /marks/*
-The following data is shown on all mark lookup pages, no matter the lookup type or response type.
+## Route: /marks?/*
+The following data is shown on all mark requests, no matter the lookup type or response type. If you call a plural URL the result will be an array of marks with the key saying `marks`. If you are updating, deleting or doing anything else to a single mark the response will be a single object with no array.
+
+#### Many Example
+```javascript
+// URL: /marks
+{
+    marks: [
+        mark_id: MARK_ID,
+        ...
+    ];
+}
+```
+
+####  Singular Example
+```javascript
+// URL: /mark/delete/MARK_ID
+{
+    mark_id: MARK_ID,
+    ...
+}
+```
 
 <table>
     <tr>
