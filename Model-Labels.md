@@ -26,7 +26,7 @@ $this->load->model('labels_model', 'labels');
         <th>Property</th>
         <th>Visibility</th>
         <th>Default Value</th>
-        <td>Description</th>
+        <th>Description</th>
     </tr>
     <tr>
         <td>$sort</td>
