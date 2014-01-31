@@ -201,6 +201,434 @@ $this->clean();
 ______
 
 
+### `figureView` - Protected
+Used to figure out if the view should render a JSON only result, a redirect or a web view.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$view</td>
+        <td>string</td>
+        <td>null</td>
+        <td>No</td>
+        <td>The view to show for the web view.</td>
+    </tr>
+    <tr>
+        <td>$redirect</td>
+        <td>string</td>
+        <td>null</td>
+        <td>No</td>
+        <td>The redirect path or url to redirect to when applicable.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+// For API or AJAX calls only
+$this->figureView();
+
+// Could be a web view, API or ajax call
+$this->figureView('marks/index');
+
+// Redirect user
+$this->figureView(null, '/marks/tag/TAG_SLUG');
+```
+______
+
+### `generateCSRF` - Protected
+Used to verify the current CSRF token vs any `REQUEST['csrf_token']` if found. Also will generate a CSRF token if the user does not have one in their session. Safe to call at all times. If not using a session it will automatically figure that out.
+
+#### Example
+```php
+$this->generateCSRF();
+```
+______
+
+### `getFlashMessages` - Protected
+Checks to find any flash messages and the flash message type. If found it sets the data to `$this->flash_message` and unsets from session.
+
+#### Example
+```php
+$this->getFlashMessages();
+```
+______
+
+### `getUserInfo` - Protected
+Used to set `$this->user_token`, `$this->user_id`, `$this->user_admin` and `$this->logged_in` on every request. Will read from session or API user token.
+
+#### Example
+```php
+$this->getUserInfo();
+```
+______
+
+### `isAdmin` - Protected
+Returns true or false if the user is an admin.
+
+#### Example
+```php
+if ($this->isAdmin() === true) {
+    // Cool, lucky you
+}
+```
+______
+
+### `isAJAX` - Protected
+Returns true or false if the request is an AJAX request.
+
+#### Example
+```php
+if ($this->isAJAX() === true) {
+    // Well aren't you fancy
+}
+```
+______
+
+### `isAPI` - Protected
+Returns true or false if the request if an API request.
+
+#### Example
+```php
+if ($this->isAPI() === true) {
+    // Smarty Pants
+}
+```
+______
+
+### `isCommandLine` - Protected
+Returns true or false if the request is coming from the command line.
+
+#### Example
+```php
+if ($this->isCommandLine() === true) {
+    // Super geek
+}
+```
+______
+
+### `isInternalAJAX` - Protected
+Returns true or false if the request is an AJAX request originating from the same domain.
+
+#### Example
+```php
+if ($this->isInternalAJAX() === true) {
+    // Do work!
+}
+```
+______
+
+### `isSameHost` - Protected
+Returns true or false if the host and referer are the same domain.
+
+#### Example
+```php
+if ($this->isSameHost() === true) {
+    // Samsies
+}
+```
+______
+
+
+### `isWebView` - Protected
+Returns true or false if the current request is for a web view.
+
+#### Example
+```php
+if ($this->isWebView() === true) {
+    // Samsies
+}
+```
+______
+
+### `redirectIfInvalidCSRF` - Protected
+Redirects the user to the url specified if the CSRF is invalid.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfInvalidCSRF();
+```
+______
+
+### `redirectIfLoggedIn` - Protected
+Redirects the user to the url specified if they are logged in.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfLoggedIn();
+```
+______
+
+### `redirectIfLoggedOut` - Protected
+Redirects the user to the url specified if the user is logged out.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfLoggedOut();
+```
+______
+
+### `redirectIfNotAdmin` - Protected
+Redirects the user to the url specified if the user is not an admin.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfNotAdmin();
+```
+______
+
+### `redirectIfNotAPI` - Protected
+Redirects the user to the url specified if the request is not an API request.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfNotAPI();
+```
+______
+
+### `redirectIfNotCommandLine` - Protected
+Redirects the user to the url specified if the request is not coming from the command line.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfNotCommandLine();
+```
+______
+
+### `redirectIfWebView` - Protected
+Redirects the user to the url specified if the request is for a web view.
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfWebView();
+```
+______
+
+### `renderJSON` - Protected
+Reads the data from `$this->data`, turns it into a JSON string and prints the response.
+
+#### Example
+```php
+$this->data['success'] = true;
+$this->renderJSON();
+```
+______
+
+### `sessionAddUser` - Protected
+Sets all the user data to the user's current session. Also sets `logged_in` key to true for the user's session.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$user</td>
+        <td>object</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>The user object to pull data from to set into the session.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->load->model('users_model', 'user');
+$user = $this->user->("email = 'EMAIL'", 1);
+if (isset($user->user_id)) {
+    $this->sessionAddUser($user);
+}
+```
+______
+
+### `sessionClear` - Protected
+Removes all session data and cookies.
+
+#### Example
+```php
+$this->sessionClear();
+```
+______
+
+### `sessionStart` - Protected
+Figures if the application should start a session based on the request. Command line and API requests will NOT start a session.
+
+
+#### Example
+```php
+$this->sessionStart();
+```
+______
+
+### `setFlashMessage` - Protected
+Sets a flash message into memory.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$message</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>The flash message/</td>
+    </tr>
+    <tr>
+        <td>$type</td>
+        <td>string</td>
+        <td>error</td>
+        <td>No</td>
+        <td>The flash message type. Can be `error` or `success`.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->setFlashMessage('my message')
+```
+______
+
 
 ### `view` - Protected
 Used to render views. If your `$data` argument you can set any number of variables just like the CI_View to be rendered in templates. This view will also support header and footer and automatically append any flash messages for the user it finds to the data.  You don't need to do that.
