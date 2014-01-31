@@ -31,7 +31,7 @@ $this->load->model('labels_model', 'labels');
     <tr>
         <td>$sort</td>
         <td>Public</td>
-        <td>string</td>
+        <td>created_on ASC</td>
         <td>The default sort direction for reads.</td>
     </tr>
 </table>
