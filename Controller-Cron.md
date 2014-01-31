@@ -24,7 +24,7 @@ Called automatically which in turn calls the parent constructor. It also does th
 * Checks if request is coming from command line, redirect out if not
 
 
-### `index` - Protected
+### `index` - Public
 Default route. Simply prints out a statement.
 
 
@@ -35,7 +35,7 @@ $ php index.php cron
 ______
 
 
-### `processEmbeds` - Protected
+### `processEmbeds` - Public
 Used to run through all the marks in the `marks` table and look for embeds. If an embed is found, it saves it; else marks the record as processed.
 
 #### Example
