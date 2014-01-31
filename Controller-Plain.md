@@ -569,7 +569,7 @@ Sets all the user data to the user's current session. Also sets `logged_in` key 
 #### Example
 ```php
 $this->load->model('users_model', 'user');
-$user = $this->user->("email = 'EMAIL'", 1);
+$user = $this->user->read("email = 'EMAIL'", 1);
 if (isset($user->user_id)) {
     $this->sessionAddUser($user);
 }
