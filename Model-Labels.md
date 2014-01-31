@@ -13,12 +13,10 @@
     </tr>
 </table>
 
-This model controls the I/O of data for the `labels` table in the database. It does all your reading and writing to and from the database.
 
 ## Loading the model
-Before you can use the model, you must load the model into memory. The second argument below is the object variable name you will use to access the model. It can be whatever you'd like. We keep them as the something descriptive.
 
-```
+```php
 $this->load->model('labels_model', 'labels');
 ```
 
