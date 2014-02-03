@@ -27,7 +27,7 @@ ______
 
 ### `latest` - Public
 
-Update DB to most current version configured in migrations.php config file.
+Update DB to most current version configured in migration.php config file.
 
 #### Example
 ```shell
