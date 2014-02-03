@@ -29,8 +29,9 @@ ______
 
 Update DB to most current version configured in migrations.php config file.
 
-```
-Example: $ php index.php migrations latest
+#### Example
+```shell
+$ php index.php migrations latest
 ```
 
 ______
@@ -57,6 +58,7 @@ Update DB to specified version
     </tr>
 </table>
 
-```
-Example: $ php index.php migrations version 7
+#### Example
+```shell
+$ php index.php migrations version 9
 ```
