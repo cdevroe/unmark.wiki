@@ -252,6 +252,6 @@ Used by `getMostRecent` and `getPopular` to retrieve the correct records.
 
 #### Example
 ```php
-return self::getTagList($user_id, $limit, 'popular');
+return self::getTagList($user_id, $limit, 'popular');g
 ```
 ______
