@@ -18,7 +18,7 @@ This controller handles the login view as well as processing the login requests.
 ## Methods
 
 ### `__construct` - Public
-Called automatically which in turn calls the parent constructor.
+Called automatically which in turn calls the parent constructor. It will also redirect you away from this route if you are already logged in.
 
 ______
 

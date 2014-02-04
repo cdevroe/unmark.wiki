@@ -27,6 +27,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Install](Controller-Install)
 * [Labels](Controller-Labels)
 * [Login](Controller-Login)
+* [Logout](Controller-Logout)
 * [[Migrations|Controller-Migrations]]
 * [[Tools|Controller-Tools]]
 
