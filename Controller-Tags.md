@@ -18,7 +18,7 @@
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -32,7 +32,7 @@
 </table>
 
 
-This controller handles the AJAX and API requests for adding a getting tags.
+This controller handles the XMLHttpRequest and API requests for adding a getting tags.
 
 
 ## Methods

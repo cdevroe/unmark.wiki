@@ -1,7 +1,7 @@
-The application is pretty much self aware of the response type to send you based on the request. There is no need to call a different url for the API vs. web view vs. internal AJAX call. They are all the same.
+The application is pretty much self aware of the response type to send you based on the request. There is no need to call a different url for the API vs. web view vs. internal XMLHttpRequest call. They are all the same.
 
 ## Example
-We are going to use the example of getting your most current marks, 30 at a time (system default). We will do this for the web view, the API call and an internal AJAX call. External AJAX calls (JSONP) are treated like API calls. You should avoid this as it will expose your security token.
+We are going to use the example of getting your most current marks, 30 at a time (system default). We will do this for the web view, the API call and an internal XMLHttpRequest call. External XMLHttpRequest calls (JSONP) are treated like API calls. You should avoid this as it will expose your security token.
 
 ### Web View
 
@@ -127,12 +127,12 @@ Array
     [view] => marks/index
 ```
 
-The web view returns a bit more data than just the marks. It will also return some stats, your most popular tags, your most recently used tags and system level labels. When you call this same url using an ajax or API call you just get the marks data and totals information.
+The web view returns a bit more data than just the marks. It will also return some stats, your most popular tags, your most recently used tags and system level labels. When you call this same url using an XMLHttpRequest or API call you just get the marks data and totals information.
 
-### Internal AJAX Call
-The system knows it's an internal ajax call by looking at the server headers. It sees that an ajax request was sent and the hosts are the same. It says 'Hey this is us!'. If your request matches this criteria the system won't look for your security token; it will use your current session information for the user.
+### Internal XMLHttpRequest Call
+The system knows it's an internal XMLHttpRequest call by looking at the server headers. It sees that an XMLHttpRequest request was sent and the hosts are the same. It says 'Hey this is us!'. If your request matches this criteria the system won't look for your security token; it will use your current session information for the user.
 
-Simply send an ajax request to `/marks`. The response will be below.
+Simply send an XMLHttpRequest request to `/marks`. The response will be below.
 
 #### Response
 ```json
@@ -193,4 +193,4 @@ Simply send an API request to `https://SITE.com/marks?user_token={TOKEN}`. It is
 }
 ```
 
-Imagine that, the same as above. While we may add or remove data points from time-to-time, the calls & logic will all remain the same. That's how we determine if your request is a web view, ajax or API. Magic. Ok not really, but still pretty cool.
+Imagine that, the same as above. While we may add or remove data points from time-to-time, the calls & logic will all remain the same. That's how we determine if your request is a web view, XMLHttpRequest or API. Magic. Ok not really, but still pretty cool.

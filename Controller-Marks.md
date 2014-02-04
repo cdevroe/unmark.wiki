@@ -35,7 +35,7 @@ Used to handle all primary requests to add a new mark to the system and to the u
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -95,7 +95,7 @@ Used to archive an existing user mark.
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -124,7 +124,7 @@ Used to remove an existing user mark. Users marks are never really deleted, they
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -144,7 +144,7 @@ URL: /mark/delete/{MARK_ID}
 ______
 
 ### `edit` - Public
-Used to edit an existing user mark. This URL is **NOT** accessible from a web view. Only for AJAX and API requests.
+Used to edit an existing user mark. This URL is **NOT** accessible from a web view. Only for XMLHttpRequest and API requests.
 
 #### Request Types
 <table>
@@ -153,7 +153,7 @@ Used to edit an existing user mark. This URL is **NOT** accessible from a web vi
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -215,7 +215,7 @@ It becomes converted to `getLabels`. We then check for this method. If it exists
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -256,7 +256,7 @@ It becomes converted to `getLabels`. We then check for this method. If it exists
     </tr>
 </table>
 
-You can call the above child methods directly from the `marks` controller by simply calling `self::getStats()`. All other requests need to come from and AJAX or API request.
+You can call the above child methods directly from the `marks` controller by simply calling `self::getStats()`. All other requests need to come from and XMLHttpRequest or API request.
 ______
 
 ### `index` - Public
@@ -269,7 +269,7 @@ Returns all the marks for the period/options provided. All marks returned are so
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -385,7 +385,7 @@ Returns all the information for a specific mark.
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -414,7 +414,7 @@ Returns 1 random mark and its information.
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -443,7 +443,7 @@ Unarchives a specific mark.
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -474,7 +474,7 @@ It becomes converted to `totalMarks`. We then check for this method. If it exist
         <th>Accessible</th>
     </tr>
     <tr>
-        <td>AJAX</td>
+        <td>XMLHttpRequest</td>
         <td>Yes</td>
     </tr>
     <tr>
@@ -515,7 +515,7 @@ It becomes converted to `totalMarks`. We then check for this method. If it exist
     </tr>
 </table>
 
-You can call the above child methods directly from the `marks` controller by simply calling `self::totalMarks()`. All other requests need to come from and AJAX or API request.
+You can call the above child methods directly from the `marks` controller by simply calling `self::totalMarks()`. All other requests need to come from and XMLHttpRequest or API request.
 
 #### Setting Time Ranges (Internal Calls)
 Simply call the private method from the child list above and pass a start and finish date.

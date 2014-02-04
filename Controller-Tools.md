@@ -12,7 +12,7 @@
 </table>
 
 
-This controller handles anonymous internal admin ajax actions called by frontend app for not logged in users.
+This controller handles anonymous internal admin XMLHttpRequest actions called by frontend app for not logged in users.
 
 
 ## Methods
@@ -21,7 +21,7 @@ This controller handles anonymous internal admin ajax actions called by frontend
 
 Called automatically which in turn calls the parent constructor. It also does the following:
 
-* Checks if request is AJAX, redirect out if not
+* Checks if request is XMLHttpRequest, redirect out if not
 
 ______
 

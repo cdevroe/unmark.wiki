@@ -231,10 +231,10 @@ Used to figure out if the view should render a JSON only result, a redirect or a
 
 #### Example
 ```php
-// For API or AJAX calls only
+// For API or XMLHttpRequest calls only
 $this->figureView();
 
-// Could be a web view, API or ajax call
+// Could be a web view, API or XMLHttpRequest call
 $this->figureView('marks/index');
 
 // Redirect user
@@ -280,12 +280,12 @@ if ($this->isAdmin() === true) {
 ```
 ______
 
-### `isAJAX` - Protected
-Returns true or false if the request is an AJAX request.
+### `isXMLHttpRequest` - Protected
+Returns true or false if the request is an XMLHttpRequest request.
 
 #### Example
 ```php
-if ($this->isAJAX() === true) {
+if ($this->isXMLHttpRequest() === true) {
     // Well aren't you fancy
 }
 ```
@@ -313,12 +313,12 @@ if ($this->isCommandLine() === true) {
 ```
 ______
 
-### `isInternalAJAX` - Protected
-Returns true or false if the request is an AJAX request originating from the same domain.
+### `isInternalXMLHttpRequest` - Protected
+Returns true or false if the request is an XMLHttpRequest request originating from the same domain.
 
 #### Example
 ```php
-if ($this->isInternalAJAX() === true) {
+if ($this->isInternalXMLHttpRequest() === true) {
     // Do work!
 }
 ```

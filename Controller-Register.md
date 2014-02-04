@@ -67,4 +67,4 @@ URL: /register/user
 Query Parameters: email={EMAIL}&password={PASSWORD}
 ```
 
-All parameters should **ALWAYS** be urlencoded. If this request is an ajax call it will return either the `user` key with the user information or an `errors` key with the error(s). If a web view it will set flash messages accordingly and redirect to where it needs to go.
+All parameters should **ALWAYS** be urlencoded. If this request is an XMLHttpRequest call it will return either the `user` key with the user information or an `errors` key with the error(s). If a web view it will set flash messages accordingly and redirect to where it needs to go.

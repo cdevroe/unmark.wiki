@@ -12,7 +12,7 @@
 </table>
 
 
-This controller handles all requests to get, update, add and read indivdual labels. This is not accessible for a web view. Only accessible for API and AJAX requests.
+This controller handles all requests to get, update, add and read indivdual labels. This is not accessible for a web view. Only accessible for API and XMLHttpRequest requests.
 
 
 ## Methods

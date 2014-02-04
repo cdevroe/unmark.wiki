@@ -156,7 +156,7 @@ Doing this will allow you to keep your error messages in one place and fix them 
 
 
 ## Supplementary actions
-For actions like simple ajax requests to update a password, email address or reset a password we use a simplified error report. When you get your JSON response there will always be a `success` key. It will be a `boolean` set to `true` or `false`. If false the action failed, if true you are good-to-go. If `false` there will also always be a `message` key returned and the value will be the error message.
+For actions like simple XMLHttpRequest requests to update a password, email address or reset a password we use a simplified error report. When you get your JSON response there will always be a `success` key. It will be a `boolean` set to `true` or `false`. If false the action failed, if true you are good-to-go. If `false` there will also always be a `message` key returned and the value will be the error message.
 
 On `success` equals `true` if data is to be returned it will be provided in the form needed. Most times when `success` is equal to `true`, it will be the only only key/value returned.
 

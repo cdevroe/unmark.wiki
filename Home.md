@@ -7,7 +7,7 @@ Hey, how's it going there? Below is a bunch of documenation for Nilai. Read it t
 * [How to Contribute](Contributing-to-Nilai)
 
 ## Data
-Every view whether a web view, internal ajax request or API call returns the same exact data, just the format changes. Web view returns an array of data just like CodeIgniter wants so it can be turned into PHP variables. The other two will always return a JSON object. The application knows what type of data to return based on the request. All the URLs to access said data stay the same no matter what of response type you require. More information on the logic of how this is accomplished at the data returned per view can be found below.
+Every view whether a web view, internal XMLHttpRequest request or API call returns the same exact data, just the format changes. Web view returns an array of data just like CodeIgniter wants so it can be turned into PHP variables. The other two will always return a JSON object. The application knows what type of data to return based on the request. All the URLs to access said data stay the same no matter what of response type you require. More information on the logic of how this is accomplished at the data returned per view can be found below.
 
 * [Response Logic](Response-Logic)
 * [Data](Data-Points)
