@@ -253,7 +253,7 @@ Used to get the correct total count of marks for search queries.
 // Searching
 $this->load->model('users_to_marks_model', 'user_marks');
 $marks = $this->user_marks->readComplete($where, $this->limit, $page, array('search' => 'google', 'user_id' => $this->user_id));
-$marks = $this->user_marks->getTotals($page, $this->limit, $marks, 'google', $this->uesr_id);
+$marks = $this->user_marks->getTotalsSearch($page, $this->limit, $marks, 'google', $this->uesr_id);
 ```
 
 ______

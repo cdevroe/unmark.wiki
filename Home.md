@@ -42,6 +42,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Plain Sessions](PlainSession-library)
 
 ### Models
+* [Plain Model](Model-Plain)
 * [Labels](Model-Labels)
 * [Marks](Model-Marks)
 * [Tags](Model-Tags)
