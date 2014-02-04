@@ -85,7 +85,7 @@ Used to create new records in the users table.
 $this->load->model('users_model', 'users');
 $user = $this->users->create(array('email' => $name, 'password' => $password));
 
-// If label was created
+// If user was created
 if (isset($user->user_id)) {
     // Good to go
 }
