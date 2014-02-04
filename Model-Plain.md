@@ -154,7 +154,7 @@ Used to mark records at inactive. Nothing is being deleted.
 ```php
 // Turn user_to_mark_id of 77 for user id of 44 inactive
 $this->load->model('users_to_marks_model', 'user_marks');
-$mark = $this->user_marks->delete("user_to_mark_id = '77' AND user_id = '44'"");
+$mark = $this->user_marks->delete("user_to_mark_id = '77' AND user_id = '44'");
 
 if (isset($mark->active) && $mark->active == '0') {
     // Good to go
