@@ -132,6 +132,11 @@ We return errors in two different methods. For the main application (marks, labe
         <td>Validation Errors</td>
         <td>If you get this error the message will be an array of errors. We return multiple validation errors if found.</td>
     </tr>
+    <tr>
+        <td>603</td>
+        <td>Invalid Request</td>
+        <td>If your request a url that does not exist when the request type is JSON.</td>
+    </tr>
 </table>
 
 ### How to set an error in the application
