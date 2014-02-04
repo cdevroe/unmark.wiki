@@ -32,6 +32,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [[Migrations|Controller-Migrations]]
 * [Register](Controller-Register)
 * [Singletons](Controller-Singletons)
+* [Tags](Controller-Tags)
 * [[Tools|Controller-Tools]]
 
 ### Libraries
