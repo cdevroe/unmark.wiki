@@ -31,6 +31,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Marks](Controller-Marks)
 * [[Migrations|Controller-Migrations]]
 * [Register](Controller-Register)
+* [Singletons](Controller-Singletons)
 * [[Tools|Controller-Tools]]
 
 ### Libraries
