@@ -43,6 +43,7 @@ For those of you who have a thirst for information, feel free to click on the li
 
 ### Models
 * [Labels](Model-Labels)
+* [Users](Model-Users)
 
 ### Helpers
 * [Data](Helper-Data)
