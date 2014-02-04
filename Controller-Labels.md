@@ -6,7 +6,7 @@
     </tr>
     <tr>
         <td>Labels</td>
-         <td><a href="https://github.com/plainmade/nilai/wiki/Controller-Plain">Plain_Controller</a></td>
+         <td><a href="Controller-Plain">Plain_Controller</a></td>
         <td>/application/controllers/labels.php</td>
     </tr>
 </table>
@@ -22,7 +22,7 @@ Called automatically which in turn calls the parent constructor. Also does the f
 
 * Redirects if logged out
 * Redirects if web view
-* Loads the [labels model](https://github.com/plainmade/nilai/wiki/Model-Labels)
+* Loads the [labels model](Model-Labels)
 
 ______
 

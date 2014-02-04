@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <td>Labels_Model</td>
-        <td><a href="https://github.com/plainmade/nilai/wiki/Model-Plain">Plain_Model</a></td>
+        <td><a href="Model-Plain">Plain_Model</a></td>
         <td>labels</td>
         <td>/application/models/labels_model.php</td>
     </tr>
@@ -86,7 +86,7 @@ If creating a system-level normal label below are the fields that can be submitt
         <td>String</td>
         <td>N/A</td>
         <td>Yes</td>
-        <td>The unique slug used for lookups. To easily create this use the [data helper method of `generateSlug`](https://github.com/plainmade/nilai/wiki/Helpers-Data.md).</td>
+        <td>The unique slug used for lookups. To easily create this use the [data helper method of `generateSlug`](Helpers-Data.md).</td>
     </tr>
     <tr>
         <td>$options.active</td>
@@ -133,7 +133,7 @@ If creating a system-level or user-defined smart labels below are the fields tha
         <td>MD5</td>
         <td>N/A</td>
         <td>Yes</td>
-        <td>The MD5 hash of the domain + path used for easy lookups. To easily create this use the [data helper method of `getSmartLabelInfo`](https://github.com/plainmade/nilai/wiki/Helpers-Data.md).</td>
+        <td>The MD5 hash of the domain + path used for easy lookups. To easily create this use the [data helper method of `getSmartLabelInfo`](Helpers-Data.md).</td>
     </tr>
     <tr>
         <td>$options.active</td>

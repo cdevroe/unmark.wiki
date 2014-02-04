@@ -12,7 +12,7 @@
 </table>
 
 
-This controller handles the installation/upgrade of the software. After initial install it is recommended that you run upgrades using the [Migrations Controller](https://github.com/plainmade/nilai/wiki/Controller-Migrations) via command line when possible.
+This controller handles the installation/upgrade of the software. After initial install it is recommended that you run upgrades using the [Migrations Controller](Controller-Migrations) via command line when possible.
 
 
 ## Methods

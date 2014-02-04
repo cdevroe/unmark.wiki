@@ -6,7 +6,7 @@
     </tr>
     <tr>
         <td>Help</td>
-        <td><a href="https://github.com/plainmade/nilai/wiki/Controller-Plain">Plain_Controller</a></td>
+        <td><a href="Controller-Plain">Plain_Controller</a></td>
         <td>/application/controllers/help.php</td>
     </tr>
 </table>

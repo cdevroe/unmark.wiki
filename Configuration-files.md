@@ -20,7 +20,7 @@ Standard file name is config.php. Locations where file can be stored are:
 
 * `application/config/config.php` (standard config with default values - commited into repo to contain feasible defaults)
 * `application/config/$ENVIRONMENT/config.php` - overrides standard config file (all files matching `application/config/*/*` are added to `.gitignore`, so not being shared in the repo). Can contain settings typical for selected environment
-* `application/config/all/app.php` - This is a tracked file that store general application configurations that are used in all enviroments. [Read about this configuration here](https://github.com/plainmade/nilai/wiki/Configs-App)
+* `application/config/all/app.php` - This is a tracked file that store general application configurations that are used in all enviroments. [Read about this configuration here](Configs-App)
 
 
 #####[Read more about Codeigniter Configs](http://ellislab.com/codeigniter/user-guide/libraries/config.html)
