@@ -34,6 +34,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Singletons](Controller-Singletons)
 * [Tags](Controller-Tags)
 * [[Tools|Controller-Tools]]
+* [User](Controller-User)
 
 ### Libraries
 * [Plain Migration](Libraries-Plain-Migration)
