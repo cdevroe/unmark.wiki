@@ -11,6 +11,26 @@
     </tr>
 </table>
 
+#### Request Types
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Accessible</th>
+    </tr>
+    <tr>
+        <td>XMLHttpRequest</td>
+        <td>Internal Only</td>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Web View</td>
+        <td>Yes</td>
+    </tr>
+</table>
+
 This controller handles the registration requests.
 
 

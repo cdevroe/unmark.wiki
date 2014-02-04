@@ -11,6 +11,26 @@
     </tr>
 </table>
 
+#### Request Types
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Accessible</th>
+    </tr>
+    <tr>
+        <td>XMLHttpRequest</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>Web View</td>
+        <td>No</td>
+    </tr>
+</table>
+
 
 This controller handles all requests to get, update, add and read indivdual labels. This is not accessible for a web view. Only accessible for API and XMLHttpRequest requests.
 

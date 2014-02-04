@@ -11,6 +11,26 @@
     </tr>
 </table>
 
+#### Request Types
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Accessible</th>
+    </tr>
+    <tr>
+        <td>XMLHttpRequest</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Web View</td>
+        <td>No</td>
+    </tr>
+</table>
+
 
 This controller allows to run migrations both up and down from CLI without admin permissions.
 

@@ -11,6 +11,26 @@
     </tr>
 </table>
 
+#### Request Types
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Accessible</th>
+    </tr>
+    <tr>
+        <td>XMLHttpRequest</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td>Web View</td>
+        <td>Yes</td>
+    </tr>
+</table>
+
 
 This controller handles the installation/upgrade of the software. After initial install it is recommended that you run upgrades using the [Migrations Controller](Controller-Migrations) via command line when possible.
 
