@@ -1,4 +1,4 @@
-Tools
+Tags
 ===============
 
 
@@ -6,7 +6,7 @@ Tools
 
 
 
-* Class name: Tools
+* Class name: Tags
 * Namespace: 
 * Parent class: [Plain_Controller](Plain_Controller.md)
 
@@ -20,10 +20,10 @@ Methods
 -------
 
 
-### \Tools::__construct()
+### \Tags::__construct()
 
 ```
-mixed Tools::\Tools::__construct()()
+mixed Tags::\Tags::__construct()()
 ```
 
 
@@ -34,43 +34,36 @@ mixed Tools::\Tools::__construct()()
 
 
 
-### \Tools::forgotPassword()
+### \Tags::index()
 
 ```
-mixed Tools::\Tools::forgotPassword()()
+mixed Tags::\Tags::index()(\number $page)
 ```
 
-Generate password recovery token and send it via email
-AJAX action
+Main view for tags
 
 
 
 * Visibility: **public**
 
+#### Arguments
 
-
-### \Tools::verifyToken()
-
-```
-mixed Tools::\Tools::verifyToken()()
-```
-
-Verify if given token is valid
-AJAX action
-
-
-
-* Visibility: **public**
+* $page **number** - &lt;p&gt;Page number&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;URLS:
+&lt;pre&gt;&lt;code&gt;/api/tags(/PAGE)?        = all labels (non-admins won&#039;t see system level labels)&lt;/code&gt;&lt;/pre&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
 
 
 
-### \Tools::resetPassword()
+### \Tags::add()
 
 ```
-mixed Tools::\Tools::resetPassword()()
+mixed Tags::\Tags::add()()
 ```
 
-Reset users password
+
 
 
 
