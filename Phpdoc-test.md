@@ -49,11 +49,6 @@ Main view for tags
 #### Arguments
 
 * $page **number** - &lt;p&gt;Page number&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;URLS:
-&lt;pre&gt;&lt;code&gt;/api/tags(/PAGE)?        = all labels (non-admins won&#039;t see system level labels)&lt;/code&gt;&lt;/pre&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
 
 
 
