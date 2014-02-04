@@ -26,17 +26,15 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Help](https://github.com/plainmade/nilai/wiki/Controller-Help)
 * [Install](https://github.com/plainmade/nilai/wiki/Controller-Install)
 * [Labels](https://github.com/plainmade/nilai/wiki/Controller-Labels)
-* [[Tools|Controller-Tools]]
 * [[Migrations|Controller-Migrations]]
+* [[Tools|Controller-Tools]]
 
 ### Libraries
+* [Plain Migration](https://github.com/plainmade/nilai/wiki/Libraries-Plain-Migration)
 * [Plain Sessions](https://github.com/plainmade/nilai/wiki/PlainSession-library)
 
 ### Models
 * [Labels](https://github.com/plainmade/nilai/wiki/Model-Labels)
-
-### Libraries
-* [Plain Migration](https://github.com/plainmade/nilai/wiki/Libraries-Plain-Migration)
 
 ### Helpers
 * [Data](https://github.com/plainmade/nilai/wiki/Helper-Data)
