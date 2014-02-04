@@ -280,7 +280,7 @@ Used to read all label data and return it in a nicely formatted structure. You c
         <td>The current page of records to return. Used as an offset in the LIMIT statement.</td>
     </tr>
     <tr>
-        <td>$page</td>
+        <td>$start</td>
         <td>integer</td>
         <td>null</td>
         <td>No</td>
