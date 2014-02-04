@@ -8,7 +8,7 @@
     <tr>
         <td>Users_Model</td>
         <td><a href="Model-Plain">Plain_Model</a></td>
-        <td>labels</td>
+        <td>users</td>
         <td>/application/models/users_model.php</td>
     </tr>
 </table>

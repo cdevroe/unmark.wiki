@@ -8,7 +8,7 @@
     <tr>
         <td>Marks_Model</td>
         <td><a href="Model-Plain">Plain_Model</a></td>
-        <td>labels</td>
+        <td>marks</td>
         <td>/application/models/marks_model.php</td>
     </tr>
 </table>
