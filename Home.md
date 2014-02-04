@@ -30,6 +30,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Logout](Controller-Logout)
 * [Marks](Controller-Marks)
 * [[Migrations|Controller-Migrations]]
+* [Register](Controller-Register)
 * [[Tools|Controller-Tools]]
 
 ### Libraries

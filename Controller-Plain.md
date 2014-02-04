@@ -509,6 +509,33 @@ $this->redirectIfNotCommandLine();
 ```
 ______
 
+### `redirectIfNotInternal` - Protected
+Redirects the user to the url specified if the request is not a web view or an internal call.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>/</td>
+        <td>No</td>
+        <td>The url or path to redirect the user to.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+$this->redirectIfNotInternal();
+```
+______
+
 ### `redirectIfWebView` - Protected
 Redirects the user to the url specified if the request is for a web view.
 #### Arguments
