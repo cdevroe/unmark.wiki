@@ -13,6 +13,7 @@ This page describes requirements and process of setting up local development ima
 `git clone git@github.com:plainmade/puppet.git`
 3. Clone nilai application to local filesystem:  
 `git clone git@github.com:plainmade/nilai.git`
+You can then normally switch branches of it in local filesystem if you wish to - all changes would be automatically reflected on the vagrant box.
 4. Edit downloaded Vagrantfile to set up required constants:
  - set up `PUPPET_MANIFESTS_BASE` constant to point to the folder with cloned puppet repo (leave/put trailing slash!)
  - set up `NILAI_LOCAL_PATH` constant to point to the folder with cloned barley application (leave/put trailing slash!)
