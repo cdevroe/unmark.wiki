@@ -25,6 +25,7 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Cron](Controller-Cron)
 * [Help](Controller-Help)
 * [Install](Controller-Install)
+* [JSON](Controller-JSON)
 * [Labels](Controller-Labels)
 * [Login](Controller-Login)
 * [Logout](Controller-Logout)

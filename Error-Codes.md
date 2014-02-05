@@ -118,24 +118,29 @@ We return errors in two different methods. For the main application (marks, labe
         <td>-</td>
     </tr>
     <tr>
-        <td>600</td>
-        <td>Security token is invalid.</td>
-        <td>System errors have reserved error numbers from 600 to 699.</td>
+        <td>403</td>
+        <td>Forbidden</td>
+        <td>System errors range from 400 to 699. The 400 to 599 range are only used when they make sense and tie directly into the HTTP/1.1 status codes to avoid confusion. If a 4xx or 5xx error code is used, the header status code will also set accordingly.</td>
     </tr>
     <tr>
-        <td>601</td>
+        <td>404</td>
+        <td>Not Found</td>
+        <td>Since some views are restricted to response types you make get a 404 error in the API or XMLHttpRequest if the route is for web view only.</td>
+    </tr>
+    <tr>
+        <td>500</td>
         <td>Internal Error</td>
         <td>-</td>
     </tr>
     <tr>
-        <td>602</td>
-        <td>Validation Errors</td>
-        <td>If you get this error the message will be an array of errors. We return multiple validation errors if found.</td>
+        <td>600</td>
+        <td>Security token is invalid.</td>
+        <td>-</td>
     </tr>
     <tr>
-        <td>603</td>
-        <td>Invalid Request</td>
-        <td>If your request a url that does not exist when the request type is JSON.</td>
+        <td>601</td>
+        <td>Validation Errors</td>
+        <td>If you get this error the message will be an array of errors. We return multiple validation errors if found.</td>
     </tr>
 </table>
 
