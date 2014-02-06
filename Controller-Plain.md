@@ -189,6 +189,43 @@ $mark = $this->addMark(array(
 ```
 ______
 
+### `checkMark` - Protected
+Used to check if a mark already exists for the current user. If so it returns the mark, if not it returns false.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Options</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$url</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>N/A</td>
+        <td>The URL to check for in the current user's account.</td>
+    </tr>
+</table>
+
+#### Example
+```php
+// Calling from child controller
+$mark = parent::checkMark('http://google.com');
+
+if ($mark == false) {
+    // Add it
+}
+else {
+    // Return it
+}
+```
+______
+
 
 
 ### `clean` - Protected
@@ -298,6 +335,17 @@ Returns true or false if the request if an API request.
 ```php
 if ($this->isAPI() === true) {
     // Smarty Pants
+}
+```
+______
+
+### `isChromeExtension` - Protected
+Returns true or false if the request is coming from the Chrome extension
+
+#### Example
+```php
+if ($this->isChromeExtension() === true) {
+    // hey hey hey
 }
 ```
 ______

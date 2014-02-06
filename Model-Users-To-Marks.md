@@ -327,6 +327,13 @@ Used to read all label data and return it in a nicely formatted structure. You c
         <td>If $options['search'] = true, Yes; else No.</td>
         <td>The user id to use for search.</td>
     </tr>
+    <tr>
+        <td>$options['url_key']</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>No</td>
+        <td>If specified it will add an INNER JOIN for the specific url_ey. Used for lookups by url_key.</td>
+    </tr>
 </table>
 
 #### Example

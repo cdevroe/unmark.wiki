@@ -46,5 +46,10 @@ Returns a 403 error.
 
 ______
 
+### `chromePing` - Public
+Used to ping from the Chrome Extension to see if the user is logged in. If looks for if the user is logged in and if the `X_CHROME_EXTENSION` header was sent.
+
+______
+
 ### `index` - Public
 A catch all that returns a 404 error.

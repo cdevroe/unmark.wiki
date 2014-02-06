@@ -114,6 +114,36 @@ URL: /marks/archive/{MARK_ID}
 ```
 ______
 
+### `check` - Public
+Used to check if the url passed is already saved to the current user's account.
+
+#### Request Types
+<table>
+    <tr>
+        <th>Type</th>
+        <th>Accessible</th>
+    </tr>
+    <tr>
+        <td>XMLHttpRequest</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td>Web View</td>
+        <td>No</td>
+    </tr>
+</table>
+
+#### Example Request
+```
+URL: /mark/check
+Query Parameters: url=http%3A%2F%2Fwww.google.com
+```
+______
+
 ### `delete` - Public
 Used to remove an existing user mark. Users marks are never really deleted, they are set to `active=0`. You can run a cronjob if you wish to remove all user marks that are inactive. We do this so the user doesn't have to wait for the table to reindex during a simple request like this.
 
