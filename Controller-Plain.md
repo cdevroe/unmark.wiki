@@ -372,6 +372,17 @@ if ($this->isInternalXMLHttpRequest() === true) {
 ```
 ______
 
+### `isPJAX` - Protected
+Returns true or false if the call is coming from the PJAX library. If so it renders the full HTML view minus the header and footer.
+
+#### Example
+```php
+if ($this->isPJAX() === true) {
+    // don't forget to pushState!
+}
+```
+______
+
 ### `isSameHost` - Protected
 Returns true or false if the host and referer are the same domain.
 
