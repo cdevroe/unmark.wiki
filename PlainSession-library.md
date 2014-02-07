@@ -1,5 +1,3 @@
-# Plain Session library
-
 ## Info
 Library based on CodeIgniter session, maintaining API compatibility and most of original features. Main changes are:
  - not saving session on user side
