@@ -82,3 +82,12 @@ All of the screenshots above are different design states. They all need to be pr
 * [Zip File](https://dl.dropboxusercontent.com/u/45930/screenshots/nilai/chrome-extension/nilai-chrome.zip)
 
 You can use the zip file by unpacking it and then going to `chrome://extensions`, check the box to enable developer mode and use the options for `Load unpacked extension`. This will allow you to make updates and refresh them in real time. To make sure things are working correctly, please have `http://nilai.plain` set up locally and have it set to the latest `nilai:release-v0.5` branch. If you want to use a different host you can. You will need to update the `manifest.json` file and the `js/nilai/base.js` file to replace `http://nilai.plain` with the host of your choice. It occurs once in each file.
+
+### Icons
+The extension needs various icon sizes. They are listed below:
+
+* 16 x 16
+* 19 x 19
+* 38 x 38
+* 48 x 48
+* 128 x 128
