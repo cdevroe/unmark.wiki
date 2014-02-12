@@ -36,3 +36,24 @@ Place any controllers in `/custom/controllers/{controller}.php`.
 
 ## Remember
 If you are loading any custom files, that you need to load them either in your custom application or in the autoload file. For custom controllers, you will need to add a route when applicable.
+
+## Security
+It's wise on your part to add any level of security you wish. Below are a few methods:
+
+### PHP
+Add this to the top of every file in the custom directory/
+```php
+<?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
+```
+
+### .htaccess
+```
+Deny from all
+```
+
+### nginx
+```
+location ~* ^/(custom) {
+    deny all;
+}
+```
