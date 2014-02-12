@@ -96,6 +96,14 @@ Updates the user's password.
         <th>Description</th>
     </tr>
     <tr>
+        <td>current_password</td>
+        <td>String</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>N/A</td>
+        <td>The current password.</td>
+    </tr>
+    <tr>
         <td>password</td>
         <td>String</td>
         <td>N/A</td>
@@ -108,5 +116,5 @@ Updates the user's password.
 #### Example
 ```
 URL: /user/update/password
-Query Parameters: password=superSecret
+Query Parameters: password=superSecret&current_password=notSecretEnough
 ```
