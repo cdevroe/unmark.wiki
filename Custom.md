@@ -41,7 +41,7 @@ If you are loading any custom files, that you need to load them either in your c
 It's wise on your part to add any level of security you wish. Below are a few methods:
 
 ### PHP
-Add this to the top of every file in the custom directory/
+Add this to the top of every file in the custom directory.
 ```php
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 ```
