@@ -11,6 +11,7 @@ The core application has default routes. If you wish to change these routes or a
 
 You don't need to redefine every route, just create your own routes file and add or update the routes you need. The core application's routes load first, then the custom routes. So you can keep the application routes, change a few of them, add new ones or a combination of all those.
 
+#### Paths
 ```
 /custom/config/routes.php
 /custom/config/{ENV}/routes.php
@@ -19,6 +20,8 @@ You don't need to redefine every route, just create your own routes file and add
 ### Autoloading
 Autoloading works just like routes except nothing in the default autoload file is overwritten. The application itself needs items to load automatically, if you custom app does, just create your own autoload file under `/custom/config/autoload.php`. You don't need to redefine anything in the core one, just add what you need. We will merge the two files at runtime.
 
+
+#### Paths
 ```
 /custom/config/autoload.php
 /custom/config/{ENV}/autoload.php
@@ -29,6 +32,8 @@ Configs work the same way as routes. We load the core application's configs firs
 
 It knows if it should append or overwrite a config. If you need to load any custom configs just for your application please add them to your autoload file.
 
+
+#### Paths
 ```
 /custom/config/{CONFIG}.php
 /custom/config/{ENV}/{CONFIG}.php
@@ -37,22 +42,22 @@ It knows if it should append or overwrite a config. If you need to load any cust
 ### Helpers, Libraries, Controllers, Models & Views
 You can redefine any of the core application's files just by placing them in the same folder structure and file name in your custom folder. If you do this for any of the above it will be loaded instead of the application's. This way when we update the core application you don't end up with bunch of merge conflicts.
 
-#### Helpers
+#### Helper Paths
 ```
 /custom/helpers/{NAME}_helper.php
 ```
 
-#### Libraries
+#### Library Paths
 ```
 /custom/libraries/{LIBRARY}.php
 ```
 
-#### Models
+#### Model Paths
 ```
 /custom/models/{MODEL}.php
 ```
 
-#### Controllers
+#### Controller Paths
 You can use folders just like you would in default CodeIgniter or place files directly in the folder.
 
 ```
@@ -60,7 +65,7 @@ You can use folders just like you would in default CodeIgniter or place files di
 /custom/controllers/{FOLDER}/{CONTROLLER}.php
 ```
 
-#### Views
+#### View Paths
 You can use folders just like you would in default CodeIgniter or place files directly in the folder.
 
 ```
