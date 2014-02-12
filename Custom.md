@@ -23,18 +23,24 @@ It knows if it should append or overwrite a config. If you need to load any cust
 You can redefine any of the core application's files just by placing them in the same folder structure and file name in your custom folder. If you do this for any of the above it will be loaded instead of the application's. This way when we update the core application you don't end up with bunch of merge conflicts.
 
 #### Helpers
-Place any helpers in `/custom/helpers/{NAME}_helper.php`.
+```
+/custom/helpers/{NAME}_helper.php
+```
 
 #### Libraries
-Place any libraries in `/custom/libraries/{LIBRARY}.php`.
+```
+/custom/libraries/{LIBRARY}.php
+```
 
 #### Models
-Place any models in `/custom/models/{MODEL}.php`.
+```
+/custom/models/{MODEL}.php
+```
 
 #### Controllers
 You can use folders just like you would in default CodeIgniter or place files directly in the folder.
 
-```text
+```
 /custom/controllers/{CONTROLLER}.php
 /custom/controllers/{FOLDER}/{CONTROLLER}.php
 ```
@@ -42,7 +48,7 @@ You can use folders just like you would in default CodeIgniter or place files di
 #### Views
 You can use folders just like you would in default CodeIgniter or place files directly in the folder.
 
-```text
+```
 /custom/views/{VIEW}.php
 /custom/views/{FOLDER}/{VIEW}.php
 ```
