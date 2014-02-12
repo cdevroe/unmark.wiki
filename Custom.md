@@ -20,7 +20,7 @@ Configs work the same way as routes. We load the core application's configs firs
 It knows if it should append or overwrite a config. If you need to load any custom configs just for your application please add them to your autoload file.
 
 ### Helpers, Libraries, Controllers and Models
-You can redefine any of the core application's files just by placing them in the same folde structure and file name in your custom folder. If you do this for any of the above it will be loaded instead of the application's. This way when we update the core application you don't end up with bunch of merge conflicts.
+You can redefine any of the core application's files just by placing them in the same folder structure and file name in your custom folder. If you do this for any of the above it will be loaded instead of the application's. This way when we update the core application you don't end up with bunch of merge conflicts.
 
 #### Helpers
 Place any helpers in `/custom/helpers/{NAME}_helper.php`.
