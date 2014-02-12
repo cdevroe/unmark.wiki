@@ -7,7 +7,7 @@ If you want controllers, models or libraries to extend application version just 
 
 
 ### Routes
-The core application has default routes. If you wish to change these routes or add new one you can by adding a `routes.php` file to your `/custom/config` folder. If you are using `ENVIORNMENT` folders in configs you can do that as well, IE: `/custom/config/development/routes.php`.
+The core application has default routes. If you wish to change these routes or add new one you can by adding a `routes.php` file to your `/custom/config` folder. If you are using `ENVIRONMENT` folders in configs you can do that as well, IE: `/custom/config/development/routes.php`.
 
 You don't need to redefine every route, just create your own routes file and add or update the routes you need. The core application's routes load first, then the custom routes. So you can keep the application routes, change a few of them, add new ones or a combination of all those.
 
