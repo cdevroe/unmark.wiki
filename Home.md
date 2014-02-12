@@ -56,3 +56,6 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Data](Helper-Data)
 * [Hash](Helper-Hash)
 * [Validation](Helper-Validation)
+
+### Custom Development
+If you want to extend Nilai, please don't update the core code. It will make merging our updates into your application a complete pain. Please follow this [guide](Custom.md) to extend your custom application.
