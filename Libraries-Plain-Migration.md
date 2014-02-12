@@ -1,4 +1,3 @@
-
 <table>
     <tr>
         <th>Controller</th>
@@ -21,6 +20,64 @@ This library extends the default Codeigniter Migration. It allows us to customiz
 ### `__construct` - Public
 Called automatically which in turn calls the parent constructor.
 
+______
+
+
+### `version` - Public
+Migrate to specified version. Overwrites the default Migrations library behaviour, so we can create database backup before migrating.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$target_version</td>
+        <td>int</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>Target schema version</td>
+    </tr>
+</table>
+
+______
+
+
+### `_make_backup` - Protected
+Create database backup and save it to file.
+
+______
+
+### `_createBackupFile` - Private
+Create database backup file in backup folder.
+
+______
+
+### `_delete_backup` - Protected
+Remove database backup file
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$backupFile</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>Path to a database backup file.</td>
+    </tr>
+</table>
+______
 
 ### `checkForColumns` - Protected
 Checks to make sure all the columns sent exist in the table sent. If not it logs an error, shows a 500 error and stops the migration. Easy way to check if all the columns per table exist before you run the migration.
