@@ -32,10 +32,20 @@ Place any libraries in `/custom/libraries/{LIBRARY}.php`.
 Place any models in `/custom/models/{MODEL}.php`.
 
 #### Controllers
-Place any controllers in `/custom/controllers/{CONTROLLER}.php`.
+You can use folders just like you would in default CodeIgniter or place files directly in the folder.
+
+```text
+/custom/controllers/{CONTROLLER}.php
+/custom/controllers/{FOLDER}/{CONTROLLER}.php
+```
 
 #### Views
-Place any views in `/custom/views/{VIEW}.php`.
+You can use folders just like you would in default CodeIgniter or place files directly in the folder.
+
+```text
+/custom/views/{VIEW}.php
+/custom/views/{FOLDER}/{VIEW}.php
+```
 
 ## Remember
 If you are loading any custom files, then you need to load them either in your custom application or in yoru autoload file. For custom controllers, you will need to add a route when applicable.
