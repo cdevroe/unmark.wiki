@@ -11,13 +11,28 @@ The core application has default routes. If you wish to change these routes or a
 
 You don't need to redefine every route, just create your own routes file and add or update the routes you need. The core application's routes load first, then the custom routes. So you can keep the application routes, change a few of them, add new ones or a combination of all those.
 
+```
+/custom/config/routes.php
+/custom/config/{ENV}/routes.php
+```
+
 ### Autoloading
 Autoloading works just like routes except nothing in the default autoload file is overwritten. The application itself needs items to load automatically, if you custom app does, just create your own autoload file under `/custom/config/autoload.php`. You don't need to redefine anything in the core one, just add what you need. We will merge the two files at runtime.
+
+```
+/custom/config/autoload.php
+/custom/config/{ENV}/autoload.php
+```
 
 ### Configs
 Configs work the same way as routes. We load the core application's configs first then any custom ones. This way you can override, add or append other items to existing application configs. Let's say your application was adding a new error code. The core application has these defined in `/application/config/all/app.php`. You want to add error code 702 for `Random error`. Simply create `custom/config/all/app.php` and add `$config['error_codes'][702] = 'Random Error'` and it will be appended to the existing error codes.
 
 It knows if it should append or overwrite a config. If you need to load any custom configs just for your application please add them to your autoload file.
+
+```
+/custom/config/{CONFIG}.php
+/custom/config/{ENV}/{CONFIG}.php
+```
 
 ### Helpers, Libraries, Controllers, Models & Views
 You can redefine any of the core application's files just by placing them in the same folder structure and file name in your custom folder. If you do this for any of the above it will be loaded instead of the application's. This way when we update the core application you don't end up with bunch of merge conflicts.
