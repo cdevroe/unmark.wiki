@@ -331,7 +331,7 @@ Returns all the marks for the period/options provided. All marks returned are so
     </tr>
     <tr>
         <td>search</td>
-        <td>/marks/search?q={QUERY}&archive=1|0</td>
+        <td>/marks/search?q={QUERY}&archive={1|0}</td>
         <td>A list of marks matching the query string. The query will search mark title, url and your notes. If you pass the archive param and set to 1, it will search your archived marks instead of active marks.</td>
     </tr>
     <tr>
