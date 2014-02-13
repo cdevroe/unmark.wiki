@@ -331,8 +331,8 @@ Returns all the marks for the period/options provided. All marks returned are so
     </tr>
     <tr>
         <td>search</td>
-        <td>/marks/search?q={QUERY}</td>
-        <td>A list of marks matching the query string. The query will search mark title, url and your notes.</td>
+        <td>/marks/search?q={QUERY}&archive=1|0</td>
+        <td>A list of marks matching the query string. The query will search mark title, url and your notes. If you pass the archive param and set to 1, it will search your archived marks instead of active marks.</td>
     </tr>
     <tr>
         <td>today</td>
@@ -403,6 +403,23 @@ If a label or tag lookup we will also append the following data:
 * `$active_tag` = array('tag_id' => $tag_id, 'tag_name' => $name);
 
 They will only be set for a label or tag lookup. All other lookups will not have this data as it does not apply.
+
+#### Sorting Your Results
+By default we sort all marks from newest to oldest. For active marks this used the `created_on` column for archived marks it uses the `archived_on` column. If you wish to switch this sorting option you can send the `sort` parameter with your request. It has two options:
+
+* newest
+* oldest
+
+It default to newest.
+
+```
+/marks/archive?sort=oldest
+/marks/archive?sort=newest
+/marks/last-year?sort=oldest
+/marks/last-year?sort=newest
+/marks/search?q=google&sort=oldest
+/marks/search?q=google&sort=newest
+```
 ______
 
 ### `info` - Public
