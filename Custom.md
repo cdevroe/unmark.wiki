@@ -39,6 +39,28 @@ It knows if it should append or overwrite a config. If you need to load any cust
 /custom/config/{ENV}/{CONFIG}.php
 ```
 
+### Migrations
+You can add your own migration files as well. In order to try and limit merge conflicts we have updated the naming convention of migration files from NNN_Migration_name.php to YYYYMMDDHHIISS_Migration_name.php. You should use the latter. This way it will limit the amount of conflicts you get when you download a new core version of Unmark that has new migrations.
+
+#### Path
+```
+/custom/migrations/YYYYMMDDHHIISS_My_Migration.php
+```
+
+In order to run this you will have to define your own migration config.
+
+```
+Path: /custom/config/migration.php
+Code: $config['migration_version'] = {MIGRATION_NUMBER};
+```
+
+Now once you do this, you own the current pointer on migration numbers. If the core version has a new migration you will have to copy the number in `/application/config/migrations.php` to  your file since your file will overwrite that key. This is actually a good thing. This way you control the update process of your database.
+
+Now run the update:
+```shell
+$ php index.php migrations latest
+```
+
 ### Helpers, Libraries, Controllers, Models & Views
 You can redefine any of the core application's files just by placing them in the same folder structure and file name in your custom folder. If you do this for any of the above it will be loaded instead of the application's. This way when we update the core application you don't end up with bunch of merge conflicts.
 
