@@ -39,6 +39,16 @@ It knows if it should append or overwrite a config. If you need to load any cust
 /custom/config/{ENV}/{CONFIG}.php
 ```
 
+### Hooks
+Hooks are already enabled by default. If you want to add any hooks to your custom app simply add them to `/custom/config/hooks.php` just as you would for a default CodeIgniter install. After that just place your files in `/custom/hooks` folder and you should be set.
+
+
+#### Paths
+```
+/custom/config/hooks.php
+/custom/hooks/{FILE}.php
+```
+
 ### Migrations
 You can add your own migration files as well. In order to try and limit merge conflicts we have updated the naming convention of migration files from NNN_Migration_name.php to YYYYMMDDHHIISS_Migration_name.php. You should use the latter. This way it will limit the amount of conflicts you get when you download a new core version of Unmark that has new migrations.
 
@@ -54,7 +64,7 @@ Path: /custom/config/migration.php
 Code: $config['migration_version'] = {MIGRATION_NUMBER};
 ```
 
-Now once you do this, you own the current pointer on migration numbers. If the core version has a new migration you will have to copy the number in `/application/config/migrations.php` to  your file since your file will overwrite that key. This is actually a good thing. This way you control the update process of your database.
+We will figure out who has the newest migration file (core or custom) and set that as the current latest migration.
 
 Now run the update:
 ```shell
