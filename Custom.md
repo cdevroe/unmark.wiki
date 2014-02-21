@@ -105,6 +105,16 @@ You can use folders just like you would in default CodeIgniter or place files di
 /custom/views/{FOLDER}/{VIEW}.php
 ```
 
+## Static Assets
+You can also override any static assets using your custom folder. In order to do this you must be using either apache or nginx (you can use something else but you are on your own for the configs). If using Apache there is already a `.htaccess` file in the `/assets` folder that will look for a match in your `/custom` folder. If found it uses it, if not if uses the original file.
+
+For nginx you can use this small configuration:
+```
+location ~* ^/assets/(.*)$ {
+   try_files /custom/assets/$1 $uri =404;
+}
+```
+
 ## Remember
 If you are loading any custom files, then you need to load them either in your custom application or in yoru autoload file. For custom controllers, you will need to add a route when applicable.
 
