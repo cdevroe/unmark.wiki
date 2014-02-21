@@ -115,6 +115,15 @@ location ~* ^/assets/(.*)$ {
 }
 ```
 
+**Apache** .htacess if using this:
+```
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{DOCUMENT_ROOT}/custom/%{REQUEST_URI}  -f
+    RewriteRule ^(.*) /custom/assets/$1 [L,QSA]
+</IfModule>
+```
+
 ## Remember
 If you are loading any custom files, then you need to load them either in your custom application or in yoru autoload file. For custom controllers, you will need to add a route when applicable.
 
