@@ -134,7 +134,7 @@ Deny from all
 
 ### nginx
 ```
-location ~* ^/(custom) {
+location ~* ^/custom {
     deny all;
 }
 ```
