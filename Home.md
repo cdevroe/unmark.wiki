@@ -42,7 +42,7 @@ For those of you who have a thirst for information, feel free to click on the li
 
 ### Libraries
 * [Plain Migration](Libraries-Plain-Migration)
-* [Plain Sessions](PlainSession-library)
+* [Plain Sessions](Libraries-Plain-Session)
 
 ### Models
 * [Plain Model](Model-Plain)
