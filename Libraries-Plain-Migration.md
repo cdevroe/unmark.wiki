@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <th>Controller</th>
+        <th>Library</th>
         <th>Extends</th>
         <th>Path</th>
     </tr>
