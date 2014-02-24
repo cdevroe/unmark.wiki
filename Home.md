@@ -23,7 +23,9 @@ For those of you who have a thirst for information, feel free to click on the li
 ### Controllers
 * [Plain Controller](Controller-Plain)
 * [Cron](Controller-Cron)
+* [Export](Controller-Export)
 * [Help](Controller-Help)
+* [Import](Controller-Import)
 * [Install](Controller-Install)
 * [JSON](Controller-JSON)
 * [Labels](Controller-Labels)
