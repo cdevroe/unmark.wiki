@@ -40,6 +40,12 @@ No need, it's done for you. Back off Buster Brown.
         <td>The CSRF token to be used by the application for the user.</td>
     </tr>
     <tr>
+        <td>$current_user</td>
+        <td>Public</td>
+        <td>array</td>
+        <td>Holds all the user information about the currently logged in user.</td>
+    </tr>
+    <tr>
         <td>$data</td>
         <td>Public</td>
         <td>array</td>
@@ -238,7 +244,7 @@ $this->clean();
 ______
 
 
-### `figureView` - Protected
+### `figureView` - Public
 Used to figure out if the view should render a JSON only result, a redirect or a web view.
 
 #### Arguments
@@ -317,7 +323,7 @@ if ($this->isAdmin() === true) {
 ```
 ______
 
-### `isXMLHttpRequest` - Protected
+### `isAJAX` - Public
 Returns true or false if the request is an XMLHttpRequest request.
 
 #### Example
@@ -328,7 +334,7 @@ if ($this->isXMLHttpRequest() === true) {
 ```
 ______
 
-### `isAPI` - Protected
+### `isAPI` - Public
 Returns true or false if the request if an API request.
 
 #### Example
@@ -339,7 +345,7 @@ if ($this->isAPI() === true) {
 ```
 ______
 
-### `isChromeExtension` - Protected
+### `isChromeExtension` - Public
 Returns true or false if the request is coming from the Chrome extension
 
 #### Example
@@ -350,7 +356,7 @@ if ($this->isChromeExtension() === true) {
 ```
 ______
 
-### `isCommandLine` - Protected
+### `isCommandLine` - Public
 Returns true or false if the request is coming from the command line.
 
 #### Example
@@ -361,7 +367,7 @@ if ($this->isCommandLine() === true) {
 ```
 ______
 
-### `isInternalXMLHttpRequest` - Protected
+### `isInternalAJAX` - Public
 Returns true or false if the request is an XMLHttpRequest request originating from the same domain.
 
 #### Example
@@ -372,7 +378,7 @@ if ($this->isInternalXMLHttpRequest() === true) {
 ```
 ______
 
-### `isPJAX` - Protected
+### `isPJAX` - Public
 Returns true or false if the call is coming from the PJAX library. If so it renders the full HTML view minus the header and footer.
 
 #### Example
@@ -395,7 +401,7 @@ if ($this->isSameHost() === true) {
 ______
 
 
-### `isWebView` - Protected
+### `isWebView` - Public
 Returns true or false if the current request is for a web view.
 
 #### Example
@@ -621,7 +627,7 @@ $this->redirectIfWebView();
 ```
 ______
 
-### `renderJSON` - Protected
+### `renderJSON` - Public
 Reads the data from `$this->data`, turns it into a JSON string and prints the response.
 
 #### Example
