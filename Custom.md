@@ -110,8 +110,8 @@ You can also override any static assets using your custom folder. In order to do
 
 For **nginx** you can use this small configuration:
 ```
-location ~* ^/assets/(.*)$ {
-   try_files /custom/assets/$1 $uri =404;
+location /assets/ {
+    try_files /custom$uri $uri =404;
 }
 ```
 
