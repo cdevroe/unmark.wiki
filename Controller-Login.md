@@ -27,7 +27,7 @@
     </tr>
     <tr>
         <td>Web View</td>
-        <td>Yes</td>
+        <td>No</td>
     </tr>
 </table>
 
@@ -43,9 +43,4 @@ Called automatically which in turn calls the parent constructor. It will also re
 ______
 
 ### `index` - Public
-Renders the view for the login page.
-
-______
-
-### `process` - Public
-Processes the login attempt.
+Renders the JSON for the request.
