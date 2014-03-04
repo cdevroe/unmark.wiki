@@ -150,7 +150,7 @@ All variables should be checked for before they are used, just so your applicati
     </tr>
     <tr>
         <td>$params['user']</td>
-        <td>Array of the current user's information (minus their password).</td>
+        <td>Array of the current user's information (minus their encrypted password).</td>
     </tr>
 </table>
 
