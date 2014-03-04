@@ -171,10 +171,14 @@ $this->sendToTracker('Exception: ' . $e->getMessage(), 'Exception', $trace);
 ______
 
 ### `setHandlers` - Public
-Simply tells PHP what methods to use when the application has exceptions and/or errors.
+Simply sets the exception handler for PHP and the register shutdown function for fatal errors. CodeIgniter already sets the error handler for us.
 
 
 #### Example
 ```php
 $this->setHandlers();
+
+// The code
+set_exception_handler(array($this, 'logException'));
+register_shutdown_function(array($this, 'createTrace'));
 ```
