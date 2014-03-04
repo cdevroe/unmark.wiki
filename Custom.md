@@ -105,6 +105,63 @@ You can use folders just like you would in default CodeIgniter or place files di
 /custom/views/{FOLDER}/{VIEW}.php
 ```
 
+## Error Tracking
+Want to track application errors to a 3rd party service? No problem. Just follow the steps below and we will send all the errors and exceptions found to your custom error tracker and you can do what you please with them.
+
+### How to set up custom error tracking
+* Add a library called `Error_Tracking` to `/custom/libraries/`. The file name should be `Error_Tracking.php`.
+* Set up a constructor to accept one parameter that is an array
+* We will pass all the error information to your library if found when it is loaded.
+* When received, you can do anything you want with the info
+
+### Information Sent
+We send an array full of error/exception information. We also send the raw exception object when it is present so you have access to that as well. The info is as follows (this example uses `$param` as the array name):
+
+All variables should be checked for before they are used, just so your application can remain sane :).
+
+<table>
+    <tr>
+        <th>Key</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$params['backtrace']</td>
+        <td>Array full of backtrace information (file, line number, etc).</td>
+    </tr>
+    <tr>
+        <td>$params['custom_data']</td>
+        <td>Array of any custom key/value pairs sent by the application.</td>
+    </tr>
+    <tr>
+        <td>$params['enviornment']</td>
+        <td>The current enviornment.</td>
+    </tr>
+    <tr>
+        <td>$params['exception_object']</td>
+        <td>If there is an exception object present we will send the raw object across as well.</td>
+    </tr>
+    <tr>
+        <td>$params['message']</td>
+        <td>Error or exception message.</td>
+    </tr>
+    <tr>
+        <td>$params['type']</td>
+        <td>The type of error or exception (IE: E_ERROR). Exceptions just say 'Exception'.</td>
+    </tr>
+    <tr>
+        <td>$params['user']</td>
+        <td>Array of the current user's information (minus their password).</td>
+    </tr>
+</table>
+
+If errors happen on the development enviornment (if you have one), it will not use the custom tracker. It will then log all issues to the CI default log files only.
+
+### How this works
+So we have a library called `Exceptional` and we overwrite CodeIgniter's `CI_Exceptions` with `Plain_Exceptions`. All errors/exceptions end being filtered to the `Exceptional` class outside of dev. From there it checks if you have the `Error_Tracking.php` file in your custom folder. If you do it loads it and sends the information above over for you to do as you wish.
+
+If this file does not exist it simply logs the same information to your default CodeIgniter log file. If this happens we scale back the backtrace a lot to just show the last file it stopped at instead of the full stacktrace.
+
+
 ## Static Assets
 You can also override any static assets using your custom folder. In order to do this you must be using either apache or nginx (you can use something else but you are on your own for the configs). If using Apache there is already a `.htaccess` file in the `/assets` folder that will look for a match in your `/custom` folder. If found it uses it, if not if uses the original file.
 
