@@ -115,7 +115,7 @@ Want to track application errors to a 3rd party service? No problem. Just follow
 * When received, you can do anything you want with the info
 
 ### Information Sent
-We send an array full of error/exception information. We also send the raw exception object when it is present so you have access to that as well. The info is as follows (this example uses `$param` as the array name):
+We send an array full of error/exception information. We also send the raw exception object when it is present so you have access to that as well. The info is as follows (this example uses `$params` as the array name):
 
 All variables should be checked for before they are used, just so your application can remain sane :).
 
