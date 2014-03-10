@@ -5,7 +5,7 @@ We return errors in two different methods. For the main application (marks, labe
     <tr>
         <th>Number</th>
         <th>Message</th>
-        <td>Notes</th>
+        <th>Notes</th>
     </tr>
     <tr>
         <td>1</td>
