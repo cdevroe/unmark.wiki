@@ -5,7 +5,7 @@ We return errors in two different methods. For the main application (marks, labe
     <tr>
         <th>Number</th>
         <th>Message</th>
-        <td>Notes</th>
+        <th>Notes</th>
     </tr>
     <tr>
         <td>1</td>
@@ -40,6 +40,16 @@ We return errors in two different methods. For the main application (marks, labe
     <tr>
         <td>7</td>
         <td>Could not delete mark.</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>This mark does't have a valid URL.</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>This mark does't have a valid title.</td>
         <td>-</td>
     </tr>
     <tr>
