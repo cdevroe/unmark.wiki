@@ -105,6 +105,94 @@ You can use folders just like you would in default CodeIgniter or place files di
 /custom/views/{FOLDER}/{VIEW}.php
 ```
 
+## Cache
+By default the app caches nothing. We leave it up to you on how you want to cache items. The system itself will attempt to cache SQL results in the models (we don't cache full pages), but if you don't have a custom cache library defined nothing will happen.
+
+To add you own custom cache library, simply create a new class called `Cache` under `/custom/libraries/cache.php`. We will look for this file, if found we will create a new cache object and send you the arguments. From there you can do as you wish with the data.
+
+You have to use some standard method in order to use your own cache. The are defined below with the acceptable arguments. Don't worry if we call a method that doesn't exist in your custom library, we just skip it. It won't error out.
+
+### `add` - Public
+Used to add a new item into cache.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$k</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>The unique key for the cache item.</td>
+    </tr>
+    <tr>
+        <td>$v</td>
+        <td>mixed</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>The value to save.</td>
+    </tr>
+    <tr>
+        <td>$override</td>
+        <td>boolean</td>
+        <td>false</td>
+        <td>No</td>
+        <td>Set to `true` to always save the cache item no matter if it is expired or not.</td>
+    </tr>
+</table>
+
+______
+
+### `delete` - Public
+Takes the key submitted an attempts to delete an cache item. Wildcards can be submitted as the last character to match all items that start with 'x'.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$k</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>The key to search for and delete from cache.</td>
+    </tr>
+</table>
+______
+
+### `read` - Public
+Reads the value of a cache key if not expired. If expired or not found, it will return false.
+
+#### Arguments
+<table>
+    <tr>
+        <th>Variable</th>
+        <th>Type</th>
+        <th>Default</th>
+        <th>Required</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>$k</td>
+        <td>string</td>
+        <td>N/A</td>
+        <td>Yes</td>
+        <td>The key to return the value for.</td>
+    </tr>
+</table>
+______
+
 ## Error Tracking
 Want to track application errors to a 3rd party service? No problem. Just follow the steps below and we will send all the errors and exceptions found to your custom error tracker and you can do what you please with them.
 
