@@ -11,7 +11,7 @@ At this time we require your table types to be set to `InnoDB`. We make use of f
 
 You do not have to worry about table type for `migrations` table as we skip this check as it's just used to track migrations.
 
-**NOTE:** We currently do not support the `db_prefix` setting in CodeIgniter's database configs. We have a feature request for this and will be updating the application to support this.
+**NOTE:** We currently do not support the `db_prefix` setting in CodeIgniter's database configs. We have a feature request for this and will be updating the application to support this. Also migrations use a full datetime prefix for filenames to avoid collisions with core OS version and custom versions. That being said 32-bit systems are not supported at this time. We are looking into another option but at this time you will have to use a 64-bit system or update migrations manually to revert back to sequential ordering.
 
 ## Data
 Every view whether a web view, internal XMLHttpRequest request or API call returns the same exact data, just the format changes. Web view returns an array of data just like CodeIgniter wants so it can be turned into PHP variables. The other two will always return a JSON object. The application knows what type of data to return based on the request. All the URLs to access said data stay the same no matter what of response type you require. More information on the logic of how this is accomplished at the data returned per view can be found below.
