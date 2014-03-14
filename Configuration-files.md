@@ -1,12 +1,12 @@
-# Way to store configuration in Nilai
+# Way to store configuration in Unmark
 
-Nilai is being developed using CodeIgniter PHP framework. In order to stick to framework's standards, configuration files for nilai should be placed in following locations:
+Unmark is being developed using CodeIgniter PHP framework. In order to stick to framework's standards, configuration files for Unmark should be placed in following locations:
 
 ### Environment configs
-Nilai can have multiple environments configured. In order to pick environment following files can be created (in order of preference):
+Unmark can have multiple environments configured. In order to pick environment following files can be created (in order of preference):
 
 1. application/config/environment.php
-2. /etc/nilai/environment.php
+2. /etc/unmark/environment.php
 Each of these files should be valid PHP script like defining ENVIRONMENT constant:
 
 ```php
