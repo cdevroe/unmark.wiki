@@ -1,4 +1,4 @@
-Hey, how's it going there? Below is a bunch of documenation for Nilai. Read it till your eyes bleed. No seriously, do that.
+Hey, how's it going there? Below is a bunch of documenation for Unmark. Read it till your eyes bleed. No seriously, do that.
 
 ## Configuration
 * [Configuration Files](Configuration-files)
@@ -70,4 +70,4 @@ For those of you who have a thirst for information, feel free to click on the li
 * [Validation](Helper-Validation)
 
 ### Custom Development
-If you want to extend Nilai, please don't update the core code. It will make merging our updates into your application a complete pain. Please follow this [guide](Custom) to extend your custom application.
+If you want to extend Unmark, please don't update the core code. It will make merging our updates into your application a complete pain. Please follow this [guide](Custom) to extend your custom application.
