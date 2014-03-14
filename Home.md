@@ -4,7 +4,7 @@ Hey, how's it going there? Below is a bunch of documenation for Unmark. Read it 
 * [Configuration Files](Configuration-files)
 
 ## Contributing
-* [How to Contribute](Contributing-to-Nilai)
+* [How to Contribute](Contributing-to-Unmark)
 
 ## Migrations & Installation
 At this time we require your table types to be set to `InnoDB`. We make use of foreign keys and cascading throughout the app.
