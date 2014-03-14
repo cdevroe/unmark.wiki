@@ -1,12 +1,12 @@
-Welcome to the Nilai Wiki. We're going to jot down some general information here.
+Welcome to the Unmark Wiki. We're going to jot down some general information here.
 
-### How to contribute to Nilai
+### How to contribute to Unmark
 
 - Fork this repo.
 - Make your changes however you'd like.
 - Submit a Pull Request.
 
-If you would like to become a full-time contributor to Nilai we'd love to have you. We can add you on GitHub once you've submitted a few Pull Requests that get accepted.
+If you would like to become a full-time contributor to Unmark we'd love to have you. We can add you on GitHub once you've submitted a few Pull Requests that get accepted.
 
 #### Git Branching Model
 
