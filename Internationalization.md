@@ -1,5 +1,5 @@
 ## Introduction
-Starting from version 1.3 Unmark has become fully localized. This page describes how to set up translated version of the site, and how to work on new translations.
+Starting from version **1.4** Unmark has become fully localized. This page describes how to set up translated version of the site, and how to work on new translations.
 
 ## Technical details
 Translations for Unmark are created using **gettext** library, which is a native solution ported to PHP using loadable module. In order to run localized version, you'll need to enable gettext extension with your PHP install. Due to the fact how gettext uses native functions in PHP extesions, you'll need to have UTF-8 encoded set of locales generated on your server for the language, you'd like to use. Otherwise translations won't load and you'll end up with original language, which is English.
