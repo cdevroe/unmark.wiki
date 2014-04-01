@@ -25,6 +25,8 @@ Config entries to change:
 
  - **$config['supported_languages']** - add a key => value entry to the array, where key is language identificator (for example 'de') and value is language shortcut from locales (for example 'de_DE')
  - **$config['default_language'] = 'de';** - where 'de' is the key from the array above
+
+One more thing you need to keep in mind is that webserver may cache the gettext translation files. So if you made changes to .po or .mo files, and they are not visible - try restarting your web server (or PHP process pool in case you're using *CGI install of PHP).
  
 ## Extra information
  - http://www.php.net/manual/en/book.gettext.php
