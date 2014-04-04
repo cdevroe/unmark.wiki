@@ -235,7 +235,7 @@ Used to edit an existing user mark. This URL is **NOT** accessible from a web vi
 #### Example Request
 ```
 URL: /mark/edit/{MARK_ID}
-Query Parameters: label_id=5&notes=Cool%20mark%20bro.%20%23awesome
+Query Parameters: label_id=5&notes=Cool%20mark%20bro.%20%23awesome&title=My%20Title
 ```
 
 All your query parameters should **ALWAYS** be urlencoded.
