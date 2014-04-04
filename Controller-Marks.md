@@ -222,6 +222,14 @@ Used to edit an existing user mark. This URL is **NOT** accessible from a web vi
         <td>N/A</td>
         <td>The notes for this mark. Any #hashmarks will be used for tags. If not sent, it will not be used in the update.</td>
     </tr>
+    <tr>
+        <td>$title</td>
+        <td>String</td>
+        <td>N/A</td>
+        <td>No</td>
+        <td>N/A</td>
+        <td>If you want to customize the mark's title just for you, send this param. If you want to remove your custom title, send this param but empty.</td>
+    </tr>
 </table>
 
 #### Example Request
