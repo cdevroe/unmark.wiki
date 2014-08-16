@@ -65,14 +65,14 @@ Used to create new records in the users table.
     <tr>
         <td>$options['email']</td>
         <td>string</td>
-        <td>N/A/td>
+        <td>N/A</td>
         <td>Yes</td>
         <td>The email address for the user.</td>
     </tr>
     <tr>
         <td>$options['password']</td>
         <td>string</td>
-        <td>N/A/td>
+        <td>N/A</td>
         <td>Yes</td>
         <td>The password for the user. The method will encrypt it for you.</td>
     </tr>
