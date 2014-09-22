@@ -1,4 +1,4 @@
-Hey, how's it going there? Below is a bunch of documenation for Unmark. Read it till your eyes bleed. No seriously, do that.
+Below is a bunch of documenation for Unmark.
 
 ## Configuration
 * [Configuration Files](Configuration-files)
