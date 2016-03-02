@@ -9,6 +9,7 @@ From [@githubtobi](https://github.com/plainmade/unmark/issues/79#issuecomment-73
 7. delete zip-file "rm unmark-master.zip"
 8. Create a Symlink to your folder in the web root "ln -s /var/www/virtual/(username)/html/bookmark bookmark.domain.tld"
 9. Create a SQL database 
-10. Start unmark setup http://bookmark.domain.tld/setup
+10. Enter the SQL credentials into /applications/config/database-sample.php and rename the file to database.php
+11. Start unmark setup http://bookmark.domain.tld/setup
 
 That's it. You can access unmark at http://bookmark.domain.tld
