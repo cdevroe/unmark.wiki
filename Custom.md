@@ -1,5 +1,5 @@
 ## Custom Directory
-The custom directory is so that you can easily extend the base open source install of Nilai. You can easily overwrite models, controllers, routes, etc. All you need to do is mirror the directory and files you want to override from the `/applications` folder. The custom loader will check under `/custom` for the file first. If found, use that. If not move to `/application` folder. So if you want to load anything custom please create a `/custom` folder.
+The custom directory is so that you can easily extend the base open source install of Unmark. You can easily overwrite models, controllers, routes, etc. All you need to do is mirror the directory and files you want to override from the `/applications` folder. The custom loader will check under `/custom` for the file first. If found, use that. If not move to `/application` folder. So if you want to load anything custom please create a `/custom` folder.
 
 Any config/route files will load both. Meaning if you redefine `/custom/configs/routes.php`, the loader will load the application version first and then your custom one. That way you can just overwrite or add what you need to configuration files and not have to redefine the entire file.
 
