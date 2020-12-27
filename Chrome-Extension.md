@@ -31,7 +31,7 @@ We also show a badge quickly over the main icon. It will say 'OK' or 'ERR' depen
 
 
 ### Searching
-To do this simply place your cursor in the url bar in Chrome. Type `nilai` then a space then your search words. After 3 characters are typed it will call home to search for your account. If it finds results they will be returned below the URL bar and you can select anyone of them to be taken directly to that page.
+To do this simply place your cursor in the url bar in Chrome. Type `unmark` then a space then your search words. After 3 characters are typed it will call home to search for your account. If it finds results they will be returned below the URL bar and you can select anyone of them to be taken directly to that page.
 
 We can extend this at a later date to return newest, oldest, etc.
 
